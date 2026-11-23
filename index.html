@@ -56,11 +56,6 @@
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 21px; align-items: stretch; }
     .card { min-width: 0; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 19px; background: #fff; box-shadow: 0 8px 24px rgba(33,59,25,.08); transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
     .card:hover { transform: translateY(-4px); border-color: #b9dc69; box-shadow: 0 14px 34px rgba(33,59,25,.15), 0 0 0 1px rgba(201,250,72,.38); }
-    .article-visual { position: relative; height: 185px; flex: 0 0 auto; background-image: linear-gradient(0deg, rgba(5,28,16,.24), transparent 45%), url("./assets/electronics-card-contact-sheet.png"); background-size: 100% 100%, 200% auto; background-repeat: no-repeat; background-color: #173621; }
-    .visual-motor { background-position: center, left top; }
-    .visual-board { background-position: center, right top; }
-    .visual-power { background-position: center, left bottom; }
-    .visual-ai { background-position: center, right bottom; }
     .card-body { display: flex; flex: 1; flex-direction: column; padding: 18px 20px 19px; }
     .card-topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .tag { display: inline-flex; align-items: center; min-height: 25px; padding: 5px 10px; border: 1px solid #d8edaa; border-radius: 999px; background: #eff8d9; color: #24351b; font-size: 11px; line-height: 1; font-weight: 850; letter-spacing: .02em; }
@@ -111,7 +106,6 @@
       .section { padding: 31px 0 40px; }
       .section-head { align-items: flex-start; flex-direction: column; gap: 8px; margin-bottom: 16px; }
       .grid { grid-template-columns: 1fr; gap: 16px; }
-      .article-visual { height: 205px; }
       .card-body { padding: 17px 18px 19px; }
       .card h3 { font-size: 19px; }
     }
@@ -158,7 +152,6 @@
   <script>
     let I = [], H = [];
     const L = { ALL: 'This Week in Technology', MOTOR: 'Motor Control', CIRCUIT: 'Circuit Design', PCB: 'PCB Artwork / Altium', SMPS: 'SMPS Design', EMI: 'EMI / EMC', FIRMWARE: 'MCU Firmware', COMPONENTS: 'Components · Interfaces', AI: 'AI · Smart Appliances' };
-    const visualClass = { MOTOR: 'visual-motor', CIRCUIT: 'visual-board', PCB: 'visual-board', COMPONENTS: 'visual-board', SMPS: 'visual-power', EMI: 'visual-power', FIRMWARE: 'visual-board', AI: 'visual-ai' };
     const e = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 
     function fixCategory(item) {
@@ -182,9 +175,8 @@
 
     function card(item) {
       const category = String(item.category || '').toUpperCase();
-      const image = visualClass[category] || 'visual-board';
       const stars = '★'.repeat(Math.max(1, Math.min(5, Number(item.rating) || 1)));
-      return `<article class="card"><div class="article-visual ${image}" aria-hidden="true"></div><div class="card-body"><div class="card-topline"><span class="tag">${e(category)}</span><span class="rating" aria-label="관련도 ${stars.length}점">${stars}</span></div><h3>${e(item.title)}</h3><div class="meta"><span>${e(item.source)}</span><span class="meta-sep">·</span><span>${e((item.published || '').slice(0, 10))}</span><span class="meta-sep">·</span><span class="sourceType">${e(item.sourceType || '')}</span><span class="lang">${item.languageGroup === 'GLOBAL' ? 'EN' : 'KO'}</span></div><div class="summary">${e(item.summary || '')}</div><div class="keywords">${(item.keywords || []).map(keyword => `<span class="kw">#${e(keyword)}</span>`).join('')}</div><a class="card-link" href="${e(item.url)}" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>`;
+      return `<article class="card"><div class="card-body"><div class="card-topline"><span class="tag">${e(category)}</span><span class="rating" aria-label="관련도 ${stars.length}점">${stars}</span></div><h3>${e(item.title)}</h3><div class="meta"><span>${e(item.source)}</span><span class="meta-sep">·</span><span>${e((item.published || '').slice(0, 10))}</span><span class="meta-sep">·</span><span class="sourceType">${e(item.sourceType || '')}</span><span class="lang">${item.languageGroup === 'GLOBAL' ? 'EN' : 'KO'}</span></div><div class="summary">${e(item.summary || '')}</div><div class="keywords">${(item.keywords || []).map(keyword => `<span class="kw">#${e(keyword)}</span>`).join('')}</div><a class="card-link" href="${e(item.url)}" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>`;
     }
 
     function render(filter) {
