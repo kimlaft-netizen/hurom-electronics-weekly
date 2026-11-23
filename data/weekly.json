@@ -1,280 +1,252 @@
 {
-  "updated": "2026-11-15T23:30:20.024515+00:00",
-  "windowStart": "2026-11-08T23:30:20.024515+00:00",
-  "windowEnd": "2026-11-15T23:30:20.024515+00:00",
-  "issueTitle": "전장 기술 TOP 15",
-  "searchedCandidates": 17,
+  "updated": "2026-11-23T00:28:27.225521+00:00",
+  "windowStart": "2026-11-16T00:28:27.225521+00:00",
+  "windowEnd": "2026-11-23T00:28:27.225521+00:00",
+  "issueTitle": "전장 기술 TOP 13",
+  "searchedCandidates": 15,
   "languageBalance": {
-    "KR": 6,
-    "GLOBAL": 9
+    "KR": 8,
+    "GLOBAL": 5
   },
   "items": [
     {
       "category": "MOTOR",
-      "title": "BLDC Motor Driver IC: Microchip Introduces MCP8048 and MCP8049",
-      "originalTitle": "BLDC Motor Driver IC: Microchip Introduces MCP8048 and MCP8049",
-      "source": "Electronics Media",
+      "title": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
+      "originalTitle": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
+      "source": "Tech Times",
       "sourceType": "뉴스/검색",
       "languageGroup": "GLOBAL",
-      "summary": "These are functionally safe for controlling three-phase brushless BLDC motors and other drives using MOSFET bridges. The chips introduced to the TME offer integrate a Low-DropOut (LDO) voltage regulators , significantly simplifying the design of modern controllers for brushless motors. Due to their high level of integration, these solutions are used , where high reliability, compact size, and compliance with functional safety standards (ISO and IEC standards) are required. integrated LIN protocol transceiver (for automotive applications). The MCP8049 offers a more economical solution for applications not requiring communication in this technology.",
+      "summary": "Dongwoon Anatech, the South Korean chipmaker best known for smartphone camera lens drivers, on Nov. 19 that it is developing 48V motor drivers, 48V eFuses and gate drivers for robots running on 12V and 48V power systems, but it gave no part numbers, sampling dates, revenue targets or named customers. The distance to cover is large: the company's published autofocus drivers list supply voltages of 2.3V to 3.6V and currents of roughly 100 to 120 milliamps, while humanoid joints increasingly run on 48V buses, a step of about 13 to 21 times in voltage, according to Buyers evaluating robot motor driver chips should read the announcement as a statement of intent, not a product launch. The Korean business outlet that Dongwoon has set up an Automotive and Robotics (A&R) Group led by Jin Park. Park said the company wants to become a key chip supplier that turns AI decisions into movement.",
       "keywords": [
-        "bldc",
         "motor",
         "driver",
+        "gate drive",
+        "current sensing",
         "mosfet",
-        "microchip",
-        "communication"
-      ],
-      "rating": 5,
-      "url": "https://www.electronicsmedia.info/2026/11/13/bldc-motor-driver-ic/",
-      "published": "2026-11-13T09:17:56+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "TDK and Microchip Technology partner to enable sensor networks for robotics",
-      "originalTitle": "TDK and Microchip Technology partner to enable sensor networks for robotics",
-      "source": "Bisinfotech",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "By navigating our site, you agree to allow us to use cookies, in accordance with our TDK Corporation and Microchip Technology Inc. are demonstrating a distributed sensor-node platform for next-generation robotic systems at electronica, Munich, this week (TDK booth B5.520). The new platform combines sensing technology from InvenSense, a TDK group company, with Microchip’s dsPIC33A Digital Signal Controller (DSC) and LAN8651/LAN8679 based 10BASE-T1S single-pair Ethernet connectivity for real-time intelligence and edge AI processing for robotics applications. Today’s humanoid robots may incorporate 100 or more sensors, as robots increasingly rely on sensors for smart perception, motor control, force and torque measurement, joint monitoring, safety and environmental awareness. The new Microchip + TDK platform is designed to help developers integrate a greater number of intelligent sensor nod",
-      "keywords": [
-        "motor",
-        "pwm",
-        "microchip",
-        "torque",
-        "connector",
-        "sensor"
+        "gate driver"
       ],
       "rating": 4,
-      "url": "https://www.bisinfotech.com/tdk-and-microchip-technology-partner-to-enable-sensor-networks-for-robotics/",
-      "published": "2026-11-12T05:51:39+00:00"
-    },
-    {
-      "category": "AI",
-      "title": "ST, DSP·엣지 AI 지원 산업용 STM32H7P MCU 출시",
-      "originalTitle": "ST, DSP·엣지 AI 지원 산업용 STM32H7P MCU 출시",
-      "source": "e4ds news",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "ST마이크로일렉트로닉스(ST)가 디지털 신호처리(DSP), 엣지 AI, 실시간 제어 기능을 강화한 산업용 마이크로컨트롤러(MCU) ‘STM32H7P’를 출시했다. 신제품은 디지털 전력, 모터 제어, 상태 모니터링 등 산업용 애플리케이션을 겨냥했으며, 전용 DSP 가속기와 신경망 처리장치(NPU)를 탑재한 것이 특징이다. ST는 10일 STM32H7P MCU를 출시했다고 밝혔다. 해당 제품은 Arm Cortex-M7 코어 기반 MCU로, DSP 및 엣지 AI 워크로드를 위한 하드웨어 가속 기능을 제공한다. 회사에 따르면 STM32H7P는 2,773 CoreMark 성능을 지원한다.",
-      "keywords": [
-        "모터",
-        "mcu",
-        "adc",
-        "stm32",
-        "회로",
-        "전원"
-      ],
-      "rating": 4,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24084",
-      "published": "2026-11-10T00:14:00+00:00"
-    },
-    {
-      "category": "AI",
-      "title": "[헬로즈업] “로봇 1대 멈추면 공장 전체가 슨다”… 로봇 500만 대 시대, ‘예지보전’이 생산성 가른다",
-      "originalTitle": "[헬로즈업] “로봇 1대 멈추면 공장 전체가 슨다”… 로봇 500만 대 시대, ‘예지보전’이 생산성 가른다",
-      "source": "헬로티",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "전 세계 로봇 500만 대 돌파… 단일 설비 고장이 셀·라인 마비시키는 연쇄 셧다운 위험 증대 ‘달력식 주기 점검’ 탈피… 진동·모터 전류·토크 데이터 기반 ‘상태 기반 예지 정비’ 필수 부품 사전 수급·계획 정비로 비계획 다운타임 최소화… 설비 수명 연장과 작업장 안전 동시 달성 글로벌 제조업계가 고속·고정밀 작업을 위해 산업용 로봇 도입을 전례 없는 속도로 늘리면서, 예기치 못한 로봇 고장이 공장 전체 생산 라인을 마비시키는 연쇄 다운타임 리스크가 급격히 고조되고 있다. 국제로봇연맹(IFR) 집계 기준 전 세계 공장에서 가동 중인 로봇이 500만 대를 돌파한 가운데, 단순히 정해진 주기마다 부품을 교체하던 전통적인 예방정비를 넘어 센서 데이터로 이상 징후를 사전 포착하는 ‘예지보전(Predictive Maintenance, 이하 PdM)’이 제조 기업의 핵심 생존 전략으로 부상했다. 공정의 로봇 의존도가 높아질수록 설비 장애의 파급력은 기하급수적으로 커진다. 단일 로봇 셀의 예기치 않은 정지는 해당 공정에 그치지 않고 후속 조립 라인의 병목을 유발해 공장 전체의 물류와 생산 스케줄을 순식간에 마비시킨다. ‘달력식 주기 점검’의 맹점… 관절·감속기 마모는 가동 중에 시작된다 미국 산업 유지보수 전문기업 ATS(Advanced Technology Services)의 롭 카본(Rob Carbone) 운영 총괄 부사장은 기존의 일정 기반 예방정비(Preventive Maintenance)가 지닌 치명적 사각지대를 지적했다.",
-      "keywords": [
-        "모터",
-        "torque",
-        "감속기",
-        "토크",
-        "과열",
-        "predictive maintenance"
-      ],
-      "rating": 3,
-      "url": "https://www.hellot.net/news/article.html?no=116303",
-      "published": "2026-11-14T11:09:32+00:00"
-    },
-    {
-      "category": "CIRCUIT",
-      "title": "The 6 Best Blender Food Processor Combos – Tried and Tested to Find Your New Kitchen Sous Chef",
-      "originalTitle": "The 6 Best Blender Food Processor Combos – Tried and Tested to Find Your New Kitchen Sous Chef",
-      "source": "Homes and Gardens",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "Design expertise in your inbox – from inspiring decorating ideas and beautiful celebrity homes to practical gardening advice and shopping round-ups. Unlock instant access to exclusive member features. Your newsletter sign-up was successful The ultimate interior design resource from the world's leading experts - discover inspiring decorating ideas, color scheming know-how, garden inspiration and shopping expertise. Members of the Next in Design Circle will receive In the Loop, our weekly email filled with trade news, names to know and spotlight moments. Together we’re building a brighter design future.",
-      "keywords": [
-        "motor",
-        "blender",
-        "food processor"
-      ],
-      "rating": 3,
-      "url": "https://www.homesandgardens.com/shopping/best-blender-food-processor-combo",
-      "published": "2026-11-13T12:50:25+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "파네시아, AI·반도체 분야 장관상·IITP 원장표창 잇달아 수상",
-      "originalTitle": "파네시아, AI·반도체 분야 장관상·IITP 원장표창 잇달아 수상",
-      "source": "e4ds news",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. SK텔레콤은 스페인 바르셀로나에서 열린 MWC26 현장에서 파네시아와 CXL(Compute eXpress Link) 기반 ‘차세대 AI 데이터센터(DC) 구조’ 공동 개발을 위한 업무협약(MOU)을 체결했다고 밝혔다. 양사는 GPU 증설 중심의 확장 방식 대신 CPU·GPU·메모리를 유연하게 연결·조합하는 구조로 전환해 자원 활용 효율과 비용 부담을 개선하는 방안을 추진한다. 서버 내부에 제한됐던 자원 연결 범위를 랙(Rack) 단위까지 확장하고, GPU 협업 연산 과정에서 범용 네트워크 대신 CXL 기반 연결 적용도 검토한다. 실제 AI 모델로 활용률·지연시간·처리량 등을 검증한 뒤 2026년 연말까지 성과물을 공개하고, 대형 환경 실증과 상용화를 추진할 계획이다.",
-      "keywords": [
-        "반도체",
-        "인공지능",
-        "스위치",
-        "통신"
-      ],
-      "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24129",
-      "published": "2026-11-13T06:35:00+00:00"
+      "url": "https://www.techtimes.com/articles/331165/20261120/robot-motor-driver-chips-camera-chipmaker-dongwoon-anatech-plans-48v-parts-names-no-specs.htm",
+      "published": "2026-11-20T12:01:51+00:00"
     },
     {
       "category": "MOTOR",
-      "title": "Open-Source Python Tool Automates Adaptive Sampling for Industrial Motor Monitoring",
-      "originalTitle": "Open-Source Python Tool Automates Adaptive Sampling for Industrial Motor Monitoring",
-      "source": "Bioengineer.org",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "A research team has introduced an open-source Python framework designed to automate adaptive sampling for industrial condition monitoring, demonstrating data reductions of up to 31 percent on motor current measurements while maintaining time-domain waveform fidelity. The software package, named DSRA-PMLO, implements an automated variant of the Dynamic Sampling Rate Algorithm optimized through parametric machine learning techniques. Developed by Hatem Algabroun, Sisi Wu, Abdelhakim Deboucha, and Muntaser Mohamed Nuttah, the tool addresses the data deluge generated by continuous high-rate sensing in industrial environments. By adjusting the sampling frequency dynamically based on signal variations rather than capturing continuous streams at a static rate, the system selectively allocates acquisition resources where rapid changes occur while thinning samples during steady-state intervals.",
-      "keywords": [
-        "motor",
-        "display",
-        "sensor",
-        "machine learning",
-        "deep learning",
-        "predictive maintenance"
-      ],
-      "rating": 3,
-      "url": "https://bioengineer.org/open-source-python-tool-automates-adaptive-sampling-for-industrial-motor-monitoring/",
-      "published": "2026-11-12T21:26:53+00:00"
-    },
-    {
-      "category": "AI",
-      "title": "AI for Motor Condition Monitoring at the Edge",
-      "originalTitle": "AI for Motor Condition Monitoring at the Edge",
-      "source": "Electronic Design",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "The independent technology information source for electronics developers is a key pillar of Industry 4.0, allowing for early detection of faults in everything from propelling liquid-cooling systems and driving industrial automation to giant turbines for generating power. Traditional forms of condition monitoring rely on centralized processing, where streams into a host system, located in either a gateway or the cloud. While effective, this approach imposes significant constraints on network bandwidth, latency, and power. with local inference capabilities can help address these challenges by processing data closer to the motor itself. By reducing the communication overhead, these sensors can reduce latency, improve overall system efficiency, and extend battery life.",
-      "keywords": [
-        "motor",
-        "sensor",
-        "communication",
-        "edge ai",
-        "neural network",
-        "predictive maintenance"
-      ],
-      "rating": 3,
-      "url": "https://www.electronicdesign.com/technologies/embedded/article/55418443/analog-devices-ai-for-motor-condition-monitoring-at-the-edge",
-      "published": "2026-11-12T15:23:24+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "파네시아, PCIe 6.4-CXL 3.2 퓨전 스위치로 CES 2027 혁신상 2개 부문 수상",
-      "originalTitle": "파네시아, PCIe 6.4-CXL 3.2 퓨전 스위치로 CES 2027 혁신상 2개 부문 수상",
-      "source": "e4ds news",
+      "title": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
+      "originalTitle": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
+      "source": "경상일보",
       "sourceType": "뉴스/검색",
       "languageGroup": "KR",
-      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. SK텔레콤은 스페인 바르셀로나에서 열린 MWC26 현장에서 파네시아와 CXL(Compute eXpress Link) 기반 ‘차세대 AI 데이터센터(DC) 구조’ 공동 개발을 위한 업무협약(MOU)을 체결했다고 밝혔다. 양사는 GPU 증설 중심의 확장 방식 대신 CPU·GPU·메모리를 유연하게 연결·조합하는 구조로 전환해 자원 활용 효율과 비용 부담을 개선하는 방안을 추진한다. 서버 내부에 제한됐던 자원 연결 범위를 랙(Rack) 단위까지 확장하고, GPU 협업 연산 과정에서 범용 네트워크 대신 CXL 기반 연결 적용도 검토한다. 실제 AI 모델로 활용률·지연시간·처리량 등을 검증한 뒤 2026년 연말까지 성과물을 공개하고, 대형 환경 실증과 상용화를 추진할 계획이다.",
+      "summary": "실링팬 브랜드 에어로웨이(Aeroway)가 주력 제품인 ‘실프(Sylph) X1~X7’과 ‘루미나(Lumina) L1~L4’ 모델에 BLDC 모터 기반의 저속 운전 기술과 저소음 설계를 적용했다고 밝혔다. 회사 측은 해당 제품의 1단 작동 소음이 약 17dB 수준이라고 설명했다. 최근 실링팬은 여름철 냉방 보조뿐 아니라 겨울철 난방 공기순환을 위한 용도로도 활용되고 있다. 이에 따라 장시간 가동하는 주거 환경에서는 최대 풍량뿐 아니라 낮은 단계에서의 작동 소음과 안정성도 제품 선택 시 고려 요소로 꼽힌다. 통상 실링팬의 성능은 최대 풍량이나 바람의 세기로 평가되기 쉽지만, 주거 공간에서 하루 종일 켜 두는 실제 사용 환경에서는 기준이 달라진다.",
       "keywords": [
-        "인공지능",
-        "스위치",
-        "통신"
+        "bldc",
+        "모터",
+        "회로"
       ],
       "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24082",
-      "published": "2026-11-10T00:12:00+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "국산 AI 반도체, 소버린 AI 심장으로…SKT·엔비디아·리벨리온, 데이터센터 동맹",
-      "originalTitle": "국산 AI 반도체, 소버린 AI 심장으로…SKT·엔비디아·리벨리온, 데이터센터 동맹",
-      "source": "e4ds news",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "국산 AI 반도체가 엔비디아 GPU와 결합해 소버린 AI 데이터센터의 핵심 인프라로 채택되면서, 한국이 반도체·데이터센터·AI 모델·서비스를 아우르는 ‘풀스택 소버린 AI’ 구축에 본격 착수했다. 서울 삼성동 코엑스에서 9일 열린 ‘NVIDIA AI Day Seoul’에서 국내 통신사인 SK텔레콤과 AI 반도체 스타트업 리벨리온, 글로벌 AI 플랫폼 기업 엔비디아가 GPU·NPU 통합 시스템 개발을 위한 업무협약(MOU)을 체결했다. 협력의 핵심은 국내에서 설계한 AI 반도체를 실제 소버린 AI 데이터센터의 주력 인프라로 활용하는 것이다. 특히 리벨리온이 개발 중인 차세대 AI 추론용 반도체 ‘Rebel R200’ NPU를 엔비디아의 NVLink Fusion 기술로 연결하고, 이를 SK텔레콤의 AI 데이터센터에 적용해 운영하는 구조다. 그동안 국내 AI 반도체 기업들은 우수한 칩 설계 역량에도 불구하고 실제 대규모 데이터센터 적용 사례를 확보하는 데 어려움을 겪어왔다.",
-      "keywords": [
-        "반도체",
-        "인공지능",
-        "통신"
-      ],
-      "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24078",
-      "published": "2026-11-09T07:20:32+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "[기술기고] 김장선 팬옵틱스 대표이사, “우주통신 패권 경쟁 ‘COTS 기반 우주 광통신’으로 승부”",
-      "originalTitle": "[기술기고] 김장선 팬옵틱스 대표이사, “우주통신 패권 경쟁 ‘COTS 기반 우주 광통신’으로 승부”",
-      "source": "e4ds news",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "2∼3년 전만 해도, 자율주행 전기자동차로 유명한 테슬라의 일론 머스크 CEO가 투자한 ‘스페이스X’는 한국에도 이미 많은 사람들이 알고 있었으나, 이 ‘스페이스X’의 위성통신 서비스인 ‘스타링크’를 아는 사람은 국내에서는 많지 않은 편이었다. 최근 러시아-우크라이나 전쟁을 통해 ‘스타링크’ 서비스의 강점이 대두되면서 우리에게도 위성통신이 광대역통신 인프라가 약한 나라들의 대안 서비스가 아니라는 것을 일깨워 주었다고 본다. 전국적으로 잘 포설된 광케이블망 기반 위에 유무선 통신망을 잘 갖춘 대한민국의 경우, 선진국 대비 다소 뒤처졌던 위성탑재 발사체 기술과 낮은 가성비로 인해 특수목적 위주로만 운영되는 위성 기반 서비스 등의 이유로 위성통신 분야의 연구가 선진국 대비 상대적으로 활발하지 않았던 게 사실이다. 반면에 2025년 12월 스타링크의 서비스가 한국에서도 시작되면서 위성통신을 기반한 차세대 이동통신망의 중요성이 대두되었다고 본다. 다행히 정부출연연구소인 한국전자통신연구원에서 이미 몇 년 전부터 유무선 통신에 더하여 비지상 네트워크 개념의 구체화 모델의 하나인 위성통신 연구를 포함한 입체 통신연구소를 운영하면서 우주통신 연구를 본격화했고, 2024년부터 한국항공우주연구원과 한국천문연구원이 우주항공청 소관 기관으로 편입되면서 우주통신 관련 연구를 하나의 주된 연구 분야로 삼아 선진 기술과의 격차를 줄이기 위해 노력 중이다.",
-      "keywords": [
-        "케이블",
-        "통신"
-      ],
-      "rating": 2,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24128",
-      "published": "2026-11-13T06:31:00+00:00"
-    },
-    {
-      "category": "AI",
-      "title": "Machine Learning Pipeline Classifies Seeded Rotating Machinery Faults in Laboratory Trials",
-      "originalTitle": "Machine Learning Pipeline Classifies Seeded Rotating Machinery Faults in Laboratory Trials",
-      "source": "Bioengineer.org",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "In a controlled proof-of-concept investigation, researchers evaluated an end-to-end machine learning condition monitoring pipeline capable of identifying mechanical fault types and estimating discrete severity levels on a laboratory test bench. Conducting experiments on an unloaded rotating rig driven by a 0.37-kilowatt induction motor, the engineering team recorded multi-axis vibration signals across ten distinct machine conditions, including healthy operation and three escalating severity tiers each of bearing contamination, mass unbalance, and shaft misalignment. Across three full assembly replications yielding thirty independent sixty-second recordings, an ensemble of gradient-boosted decision trees trained on eighteen statistical and spectral descriptors attained a window-level classification accuracy of 98.9 percent, alongside a balanced accuracy of 98.9 percent, a macro-averaged F",
-      "keywords": [
-        "motor",
-        "machine learning"
-      ],
-      "rating": 2,
-      "url": "https://bioengineer.org/machine-learning-pipeline-classifies-seeded-rotating-machinery-faults-in-laboratory-trials/",
-      "published": "2026-11-12T08:03:11+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "TDK and Microchip Develop Ethernet Sensor Platform for Robotics",
-      "originalTitle": "TDK and Microchip Develop Ethernet Sensor Platform for Robotics",
-      "source": "www.embedded.com",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "www.embedded.com",
-      "keywords": [
-        "microchip",
-        "sensor"
-      ],
-      "rating": 2,
-      "url": "https://www.embedded.com/tdk-and-microchip-develop-ethernet-sensor-platform-for-robotics/",
-      "published": "2026-11-11T17:51:47+00:00"
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1072918",
+      "published": "2026-11-23T00:26:57+00:00"
     },
     {
       "category": "CIRCUIT",
-      "title": "Newest 'stm32' Questions",
-      "originalTitle": "Newest 'stm32' Questions",
-      "source": "Electrical Engineering Stack Exchange",
-      "sourceType": "뉴스/검색",
+      "title": "A Replacement PCB for the Echo Dot",
+      "originalTitle": "A Replacement PCB for the Echo Dot",
+      "source": "Hackaday",
+      "sourceType": "기술 블로그",
       "languageGroup": "GLOBAL",
-      "summary": "Electrical Engineering Stack Exchange",
+      "summary": "The Amazon Echo and other voice-controlled home assistants provide so much promise of a style future of machines at your service. They would be a must-have accessory, were it not that they rely on the data centres of a large corporation that does not necessarily have your best interests at heart. But what if you like the Echo, but not the cloud? If you’re [ale1800], you take a 3rd generation Echo Dot, gut it, and put your own PCB inside to offer a local service The device keeps the Dot interface and microphone array, and connects to a Home Assistant server. As you’d imagine it needs a more powerful computer at its heart than a run-of-the-mill microcontroller, so it uses an ESP32-P4 application processor, with the usual ESP32-S3 companion for connectivity.",
       "keywords": [
-        "stm32"
+        "microcontroller",
+        "firmware",
+        "bootloader",
+        "pcb",
+        "led"
       ],
-      "rating": 1,
-      "url": "https://electronics.stackexchange.com/questions/tagged/stm32?tab=Newest",
-      "published": "2026-11-12T07:34:02+00:00"
+      "rating": 3,
+      "url": "https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/",
+      "published": "2026-11-22T09:00:03+00:00"
     },
     {
       "category": "AI",
-      "title": "Oilfield Predictive Maintenance Market to Reach US$ 6.5 Billion at 16.5% CAGR by 2033 | Persistence Market Research",
-      "originalTitle": "Oilfield Predictive Maintenance Market to Reach US$ 6.5 Billion at 16.5% CAGR by 2033 | Persistence Market Research",
-      "source": "openPR.com",
+      "title": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
+      "originalTitle": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
+      "source": "Analytics Insight",
       "sourceType": "뉴스/검색",
       "languageGroup": "GLOBAL",
-      "summary": "Press release - Persistence Market Research - Oilfield Predictive Maintenance Market to Reach US$ 6.5 Billion at 16.5% CAGR by 2033 | Persistence Market Research - published on openPR.com The global oilfield predictive maintenance market is expected to reach US 2 2 billion in 2026 and US 6 5 billion by 2033 expanding at a CAGR of 16 5 during the forecast period according to Persistence Market Research Growth ...",
+      "summary": "AI analyzes machine data to detect early fault signs and predict possible equipment failures. Predictive maintenance reduces unexpected downtime, repair costs, and unnecessary part replacements. Smart factory tools help manufacturers improve equipment life, worker safety, and production efficiency. A sudden machine failure can stop a whole production line, hold up customer orders and push repair bills up within hours. For a factory, even a short break in work costs real money.",
       "keywords": [
+        "motor",
+        "sensor",
         "predictive maintenance"
       ],
-      "rating": 1,
-      "url": "https://www.openpr.com/news/4686020/oilfield-predictive-maintenance-market-to-reach-us-6-5-billion",
-      "published": "2026-11-10T06:06:42+00:00"
+      "rating": 3,
+      "url": "https://www.analyticsinsight.net/amp/story/artificial-intelligence/how-ai-powered-predictive-maintenance-is-transforming-modern-manufacturing",
+      "published": "2026-11-20T05:08:32+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
+      "originalTitle": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
+      "source": "비욘드포스트",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "등록번호 : 서울 아04642 / 등록일자 : 2017. 17 제호 : 비욘드포스트 / 발행인·편집인 : 유현희 / 정보보호책임자 : 황상욱 / 고충처리인 : 이순곤 대표전화 : 02-782-0365 / Email : news@beyondpost.co.kr (07262) 서울특별시 영등포구 선유로 114, 603호(양평동1가, 양평자이비즈타워) . mail to news@beyondpost.co.kr 「열린보도원칙」 당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정 보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다. 고충처리인 이순곤 02-782-0365 news@beyondpost.co.kr",
+      "keywords": [
+        "bldc",
+        "모터",
+        "가전"
+      ],
+      "rating": 3,
+      "url": "https://www.beyondpost.co.kr/view.php?ud=2026112009215442179aeda69934_30",
+      "published": "2026-11-20T00:26:02+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
+      "originalTitle": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 기초과학연구원(IBS)과 UNIST, POSTECH 공동 연구진이 2차원 반도체 기반 양자광원의 상온 발광 성능을 높였다. 연구팀은 상온에서 쉽게 퍼지는 엑시톤을 나노홀 구조에 가두고, 열처리로 과잉 전하를 줄여 빛 방출 조건을 개선했다. 그 결과 엑시톤 구속 효율은 약 98%, 발광 효율은 기존 대비 약 130배 높아졌다. 연구 결과는 3월 13일 국제학술지 사이언스 어드밴시스에 게재됐다.",
+      "keywords": [
+        "회로",
+        "반도체",
+        "통신"
+      ],
+      "rating": 3,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24180",
+      "published": "2026-11-19T02:02:00+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
+      "originalTitle": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 한국재료연구원·부산대·항공대 공동 연구팀이 티타늄 기반 금속-유기 골격체(Ti-MOF)와 전기화학 기술을 결합해 섬유형 태양전지의 염료흡착 공정 시간을 16시간에서 30분으로 단축했다. 발전효율 7.06%를 확보하고 5,000회 굽힘과 20회 세탁 후에도 성능을 유지하는 내구성을 검증했으며, 웨어러블 기기와 스마트 의류의 자가발전 소자 실용화를 앞당길 것으로 기대된다. 한국재료연구원 연구자 8명이 엘스비어 선정 ‘2026 세계 최상위 2% 연구자’ 목록에 올랐다. 이 중 7명은 2년 연속 선정되며 금속·세라믹·복합소재 등 재료 분야에서의 국제 학술 경쟁력을 지속적으로 입증했다.",
+      "keywords": [
+        "반도체",
+        "센서",
+        "통신"
+      ],
+      "rating": 3,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24177",
+      "published": "2026-11-19T02:00:00+00:00"
+    },
+    {
+      "category": "AI",
+      "title": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
+      "originalTitle": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "[편집자주]SDV(소프트웨어 정의 차량) 시대에는 MCU가 단순 제어장치를 넘어 OTA 업데이트, 사이버보안, 차량 통신, AI 처리까지 담당하는 핵심 플랫폼으로 진화하고 있다. 이런 가운데 ST마이크로일렉트로닉스(STMicroelectronics)가 출시한 Stellar P3E는 실시간 제어와 AI 추론 기능을 통합한 차량용 MCU로, Neural-ART 가속기와 xMemory를 통해 ECU 통합, 엣지 AI, 기능 안전을 지원한다. 이 제품을 통해 자동차 제조사는 비용 절감, 전력 효율 향상, 개발 기간 단축 효과를 기대할 수 있으며, 예측 유지보수와 가상 센서 같은 AI 기능 구현도 가능하다. 이에 본지는 11월26일 ‘차량용 전장 통합 제어와 Edge AI를 위한 차세대 MCU Stellar P3E’를 주제로 웨비나를 진행하는 손성배 ST 매니저와 만나 차세대 MCU인 ‘Stellar P3E’에 대해 자세히 들어보는 자리를 마련했다. ■ SDV(Software Defined Vehicle) 전환이 가속화되면서 차량용 MCU에 요구되는 역할은 과거와 비교해 어떻게 달라지고 있나 SDV로의 전환은 자동차의 기능을 개발하고 발전시키는 방식을 바꾸고 있다.",
+      "keywords": [
+        "모터",
+        "mcu",
+        "pcb",
+        "sensor",
+        "edge ai",
+        "predictive maintenance"
+      ],
+      "rating": 3,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24157",
+      "published": "2026-11-17T06:43:00+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
+      "originalTitle": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. ST마이크로일렉트로닉스가 DSP와 엣지 AI 처리용 하드웨어 가속기를 탑재한 STM32H7P MCU를 출시했다. 520MHz Cortex-M7 코어에 HSP와 NPU 가속기를 통합해 FFT 처리는 5배, AI 추론은 15~40배 빠르게 동작한다. 산업용 디지털 전력·모터제어·상태모니터링 애플리케이션을 대상으로 2027년 1월 양산을 목표로 한다. ST마이크로일렉트로닉스가 STM32 마이크로컨트롤러 기반 엣지 AI 개발 환경을 통합하는 신규 툴 4종을 11월 말 출시한다.",
+      "keywords": [
+        "모터",
+        "모터제어",
+        "mcu",
+        "stm32",
+        "wi-fi",
+        "edge ai"
+      ],
+      "rating": 3,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24152",
+      "published": "2026-11-17T01:48:00+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
+      "originalTitle": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
+      "source": "bmwblog",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "The Neue Klasse M3 (ZA0) runs a one-millisecond central computer, does ABS with its motors and regains about one lap in three on track. 838 hp (625 kW) and 1,200 Nm (885 lb-ft) from four electric motors, according to BMW’s preliminary figures, which makes it the most powerful M3 ever built. Before we drove prototypes at BMW’s Miramas proving ground in southern France, the BMW M engineers behind the car spent two hour-long workshops explaining how a four-motor sedan with a 100-kWh battery is supposed to feel like an M3. Power took up the least time. Most of the discussion was about the structure that ties the battery to both axles, a central computer that decides what each wheel does every millisecond, and M eDrive, a six-stage system with shift paddles, shift lights and a limiter for a car that has no gears.",
+      "keywords": [
+        "motor",
+        "driver",
+        "torque",
+        "gearbox",
+        "led"
+      ],
+      "rating": 3,
+      "url": "https://www.bmwblog.com/2026/11/16/electric-bmw-m3-specs-technology/",
+      "published": "2026-11-16T23:06:52+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
+      "originalTitle": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
+      "source": "Frontier India",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "Russia's Rostec has unveiled the DMР 2854, a 2.5 kW low-voltage electric motor designed for robotics, drones, and industrial machinery. Could this new development challenge established Chinese and Western suppliers in the growing market for high-performance electric drives? Russia’s Radioelectronic Technologies Concern (KRET), part of the state-owned Rostec Corporation, has introduced eight new models of compact electric motors designed for drones, robotic systems, and industrial equipment. These motors are intended for industrial equipment, robotic systems, and drones. The DMP 2854 motor received particular attention among them.",
+      "keywords": [
+        "bldc",
+        "pmsm",
+        "motor",
+        "torque",
+        "gearbox",
+        "wiring"
+      ],
+      "rating": 3,
+      "url": "https://frontierindia.com/russias-new-2-5-kw-motor-the-technology-behind-its-next-generation-of-robots/",
+      "published": "2026-11-16T02:50:00+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
+      "originalTitle": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
+      "source": "시사저널e",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "[시사저널e=고명훈 기자] LG이노텍이 스마트홈 카메라 등 가전·사물인터넷(IoT) 기기에 적용할 수 있는 차세대 복합통신 모듈 개발에 나서며 무선통신 부품 사업 경쟁력을 강화하고 있다. 기존 와이파이(Wi-Fi)와 블루투스(Bluetooth) 중심의 통신 기술에 저전력 네트워크 기술인 스레드(Thread)를 통합해 여러 스마트홈 기기 간 연결성을 높이는 것이 핵심이다. 모회사인 LG전자가 인공지능(AI) 기반 스마트홈 플랫폼과 가정용 로봇 개발에 속도를 내고 있단 점도 주목된다. 향후 홈로봇과 스마트가전 간 연동이 확대될 경우 LG이노텍의 무선통신 기술 역시 새로운 활용 기회를 확보할 수 있을 것으로 예상된다. 16일 전자업계에 따르면 LG이노텍은 와이파이·블루투스·스레드를 하나의 부품에 통합한 ‘스마트홈 카메라용 복합통신 모듈’ 개발을 완료했다.",
+      "keywords": [
+        "모터",
+        "반도체",
+        "가전",
+        "bluetooth",
+        "wi-fi",
+        "인공지능"
+      ],
+      "rating": 3,
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425061",
+      "published": "2026-11-16T02:20:29+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
+      "originalTitle": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "AMD가 AI 추론(Inference) 반도체 전문기업 Taalas 인수를 완료하며 AI 인프라 포트폴리오 강화에 나섰다. AMD는 17일 탈라스 인수 절차를 마무리했다고 발표했다. 이번 인수를 통해 AMD는 AI 추론용 전용 실리콘 기술과 엔지니어링 역량을 확보하고, 장기적인 AI 추론 제품 로드맵을 강화할 계획이다. 최근 생성형 AI 서비스 확산과 함께 AI 추론 수요가 빠르게 증가하는 가운데, AMD는 이번 인수가 특정 AI 워크로드에 최적화된 고효율 컴퓨팅 솔루션 개발에 기여할 것으로 기대하고 있다. AMD는 탈라스의 기술과 연구 인력을 확보함으로써 AI 모델 실행 단계에서 요구되는 성능과 전력 효율을 높일 수 있는 기반을 마련했다고 설명했다.",
+      "keywords": [
+        "반도체",
+        "통신"
+      ],
+      "rating": 2,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24172",
+      "published": "2026-11-18T07:01:43+00:00"
     }
   ]
 }
