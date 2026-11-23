@@ -1,1 +1,236 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HUROM Electronics Weekly</title><style>:root{--n:#183b27;--b:#242424;--bg:#f3f7eb;--i:#1f1f1f;--m:#666666}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--i);font-family:Arial,"Noto Sans KR",sans-serif}.w{max-width:1200px;margin:auto;padding:0 22px}header{position:sticky;top:0;z-index:9;background:var(--n);color:#fff}.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:inherit;text-decoration:none;display:inline-block}.brand span{color:#f2f5eb}.menu{display:flex;gap:5px;overflow:auto}.menu button{border:0;background:transparent;color:#d8e2f0;padding:10px;border-radius:8px;font-weight:700;white-space:nowrap;cursor:pointer}.menu button.active{background:#ffffff18;color:#fff}.hero{background:linear-gradient(120deg,#173e27 0%,#326638 56%,#5c8133 100%);color:#fff;padding:48px 0}.hero h1{font-size:clamp(14px,3.7vw,50px);letter-spacing:-.045em;white-space:nowrap;margin:8px 0}.hero h1 small{font-size:50%;letter-spacing:0}.hero p{color:#d9e4f0}.chips{display:flex;gap:8px;margin-top:18px}.chip{border:1px solid #ffffff38;border-radius:999px;padding:7px 11px;font-size:12px}section{padding:35px 0}.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #e1ead8;border-radius:18px;padding:21px;box-shadow:0 5px 20px #2d4a1b18}.tag{display:inline-block;background:#edf5d8;color:#242424;border-radius:999px;padding:6px 9px;font-size:11px;font-weight:850}.rating{float:right;color:#df9700}.card h3{font-size:18px;line-height:1.42;margin:13px 0 8px}.meta{font-size:12px;color:#666666}.summary{color:#303030;font-size:14px;line-height:1.65;margin:15px 0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;line-clamp:6;overflow:hidden}.keywords{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0 17px}.kw{background:#f1f6e7;color:#242424;border:1px solid #dce9c4;padding:5px 8px;border-radius:999px;font-size:11px;font-weight:700}.card a{color:var(--b);font-size:13px;font-weight:750}.empty{grid-column:1/-1;background:#fff;padding:30px;text-align:center}.sourceType{color:#666666}.lang{display:inline-block;margin-left:6px;padding:2px 6px;border-radius:999px;background:#edf3e4;color:#333333;font-size:10px;font-weight:700}footer{text-align:center;color:#666666;padding:26px;font-size:12px}@media(max-width:900px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.menu{width:100%}.grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.grid{grid-template-columns:1fr}}.archive-week{margin:0;border-bottom:1px solid #dce5d1}.archive-week details>summary{list-style:none;cursor:pointer;padding:16px 0;font-size:16px;font-weight:750;color:#242424;display:flex;align-items:center;justify-content:space-between}.archive-week details>summary::-webkit-details-marker{display:none}.archive-week details>summary:after{content:"상세보기 +";font-size:13px;color:#42643a;font-weight:700}.archive-week details[open]>summary:after{content:"접기 −"}.archive-week .grid{padding:0 0 20px}.secret-trigger{appearance:none;font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:default}</style></head><body><header><div class="w nav"><a class="brand" href="./" aria-label="HUROM Electronics Weekly 메인으로">HUROM <span>Electronics Weekly</span></a><nav class="menu"><button class="active" data-f="ALL">Weekly</button><button data-f="MOTOR">Motor</button><button data-f="CIRCUIT">Circuit</button><button data-f="COMPONENTS">Components</button><button data-f="AI">AI</button><button data-f="PCB">PCB Artwork</button><button data-f="SMPS">SMPS</button><button data-f="EMI">EMI</button><button data-f="FIRMWARE">Firmware</button></nav></div></header><div class="hero"><div class="w"><h1>주간 전장·제어 기술 동향 브리핑 <small>(매주 월요일 8시 업데이트)</small></h1><div class="chips"><span class="chip" id="issue">TOP 30</span><span class="chip" id="ud">업데이트 확인 중</span><span class="chip" id="cnt">0건</span></div></div></div><section><div class="w"><div class="head"><h2 id="st">This Week in Technology</h2></div><div class="grid" id="cards"><div class="empty">불러오는 중</div></div></div></section><section id="archiveSection" hidden><div class="w"><div class="head"><h2>Previous Weeks</h2></div><div id="archiveWeeks"></div></div></section><footer>HUROM Electronics Weekly, Made by 휴롬R&amp;D본부 전장<button type="button" class="secret-trigger" id="manualUpdate" aria-label="주간 자료 수동 업데이트">제</button>어팀</footer><script>let I=[],H=[];const L={ALL:'This Week in Technology',MOTOR:'Motor Control',CIRCUIT:'Circuit Design',PCB:'PCB Artwork / Altium',SMPS:'SMPS Design',EMI:'EMI / EMC',FIRMWARE:'MCU Firmware',COMPONENTS:'Components · Interfaces',AI:'AI · Smart Appliances'};const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function fixCategory(x){let t=String(x.originalTitle||x.title||'').toLowerCase();if(/반도체|semiconductor|chipset|\bchip\b|\bdram\b|\bnand\b|\bmemory\b|\bipm\b|\bigbt\b|power module|전력모듈|칩셋/i.test(t))x.category='COMPONENTS';else if(x.category==='SMPS'&&/(?:emi|emc)[\s\-_/]*(?:filter|필터)|(?:filter|필터)[\s\-_/]*(?:emi|emc)/i.test(t))x.category='EMI';return x}function good(x){let v=String(x.summary||'').trim(),t=String(x.title||'').trim(),n=z=>z.toLowerCase().replace(/[^a-z0-9가-힣]/g,'');v=v.replace(/\s*(?:\||｜|[-–—])\s*(?:에이빙|aving)\s*$/i,'').trim();let o=String(x.source||'').trim();if(o&&v.toLowerCase().endsWith(o.toLowerCase()))v=v.slice(0,-o.length).replace(/[\s|｜:：\-–—·]+$/,'').trim();if(t&&n(v).startsWith(n(t)))v=v.slice(t.length).replace(/^[\s|｜:：\-–—·…\"'“”]+/,'').trim();x.summary=v;return !!v&&n(v)!==n(t)&&!v.startsWith('본문 미리보기를 가져오지 못했습니다')}function card(x){return '<article class="card"><span class="tag">'+e(x.category)+'</span><span class="rating">'+('★'.repeat(+x.rating||1))+'</span><h3>'+e(x.title)+'</h3><div class="meta">'+e(x.source)+' · '+e((x.published||'').slice(0,10))+' · <span class="sourceType">'+e(x.sourceType||'')+'</span><span class="lang">'+(x.languageGroup==='GLOBAL'?'EN':'KO')+'</span></div><div class="summary">'+e(x.summary||'')+'</div><div class="keywords">'+(x.keywords||[]).map(k=>'<span class="kw">#'+e(k)+'</span>').join('')+'</div><a href="'+e(x.url)+'" target="_blank" rel="noopener noreferrer">원문 보기 →</a></article>'}function r(f){let a=(f==='ALL'?I:I.filter(x=>x.category===f)).slice().sort((x,y)=>(+y.rating||1)-(+x.rating||1)||String(y.published||'').localeCompare(String(x.published||'')));st.textContent=L[f]||f;cnt.textContent=a.length+'건';cards.innerHTML=a.length?a.map(card).join(''):'<div class="empty">자료 없음</div>';let past=H.map(w=>({...w,items:(w.items||[]).filter(x=>f==='ALL'||x.category===f)})).filter(w=>w.items.length);archiveSection.hidden=!past.length;archiveWeeks.innerHTML=past.map(w=>'<div class="archive-week"><details><summary>'+e(w.week)+' · '+w.items.length+'건</summary><div class="grid">'+w.items.map(card).join('')+'</div></details></div>').join('')}document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.remove('active'));b.classList.add('active');r(b.dataset.f)});document.getElementById('manualUpdate').addEventListener('click',async()=>{if(!window.confirm('주간 자료 업데이트를 지금 실행하시겠습니까?'))return;const password=window.prompt('업데이트 승인 암호를 입력하세요.');if(password===null)return;try{const response=await fetch('/api/trigger-update',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password})});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.error||'요청 실패');window.alert('업데이트를 요청했습니다. GitHub Actions에서 진행 상태를 확인할 수 있습니다.')}catch(error){window.alert('업데이트 요청에 실패했습니다: '+error.message)}});Promise.all([fetch('./data/weekly.json?'+Date.now()).then(x=>x.json()),fetch('./data/archive.json?'+Date.now()).then(x=>x.ok?x.json():{weeks:[]}).catch(()=>({weeks:[]}))]).then(([d,h])=>{I=(d.items||[]).map(fixCategory).filter(good);H=(h.weeks||[]).map(w=>({...w,items:(w.items||[]).map(fixCategory).filter(good)}));issue.textContent='전장 기술 TOP '+I.length;ud.textContent='업데이트 '+(d.updated||'').slice(0,10);r('ALL')})</script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2417">
+  <title>HUROM Electronics Weekly</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #0b2417;
+      --forest-2: #123c25;
+      --lime: #c9fa48;
+      --lime-deep: #7caa25;
+      --paper: #f7f8ef;
+      --ink: #171c18;
+      --muted: #647066;
+      --line: #dfe8d4;
+      --gold: #df9700;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+    a { color: inherit; }
+    .wrap { width: min(1440px, calc(100% - 56px)); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 20; background: rgba(8, 30, 18, .97); color: #fff; border-bottom: 1px solid rgba(201,250,72,.2); backdrop-filter: blur(14px); }
+    .nav { min-height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; color: #fff; text-decoration: none; font-weight: 850; letter-spacing: -.03em; white-space: nowrap; }
+    .brand-mark { width: 10px; height: 10px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 14px rgba(201,250,72,.8); }
+    .brand span:last-child { color: #d8f58b; }
+    .menu { display: flex; align-items: center; justify-content: flex-end; gap: 5px; overflow-x: auto; scrollbar-width: none; }
+    .menu::-webkit-scrollbar { display: none; }
+    .menu button { position: relative; flex: 0 0 auto; border: 0; background: transparent; color: #d7e1d8; padding: 12px 11px; font: 700 14px/1 Arial, sans-serif; cursor: pointer; }
+    .menu button:hover, .menu button.active { color: var(--lime); }
+    .menu button.active::after { content: ""; position: absolute; height: 2px; background: var(--lime); left: 11px; right: 11px; bottom: 5px; box-shadow: 0 0 10px rgba(201,250,72,.75); }
+
+    .hero { isolation: isolate; position: relative; overflow: hidden; color: white; background: var(--forest); min-height: 330px; display: flex; align-items: center; }
+    .hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(5,24,14,.99) 0%, rgba(6,29,16,.93) 31%, rgba(7,32,18,.62) 56%, rgba(8,32,17,.12) 100%), url("./assets/electronics-hero.png") center 54% / cover no-repeat; }
+    .hero::after { content: ""; position: absolute; z-index: -1; width: 55vw; height: 180px; right: 10%; bottom: -150px; border-radius: 50%; background: rgba(148,224,48,.24); filter: blur(75px); }
+    .hero-inner { padding: 43px 0 46px; }
+    .eyebrow { margin: 0 0 16px; color: var(--lime); font-size: 12px; font-weight: 850; letter-spacing: .2em; text-transform: uppercase; }
+    .hero h1 { max-width: 950px; margin: 0; color: #fff; font-size: clamp(34px, 4.25vw, 60px); line-height: 1.16; letter-spacing: -.065em; text-wrap: balance; text-shadow: 0 3px 24px rgba(0,0,0,.23); }
+    .schedule { display: inline-flex; align-items: center; gap: 8px; margin: 15px 0 0; padding: 8px 13px; border: 1px solid rgba(226,255,176,.7); border-radius: 999px; color: #f4ffdc; background: rgba(6,30,15,.35); font-size: 14px; font-weight: 700; }
+    .schedule::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 9px var(--lime); }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
+    .chip { display: inline-flex; align-items: center; gap: 7px; min-height: 35px; padding: 7px 12px; border: 1px solid rgba(228,245,214,.34); border-radius: 999px; background: rgba(4,21,12,.32); color: #fff; font-size: 13px; font-weight: 700; backdrop-filter: blur(5px); }
+    .chip:first-child { border-color: var(--lime); background: var(--lime); color: #152313; }
+    .chip-value { font-variant-numeric: tabular-nums; }
+
+    main { min-height: 60vh; }
+    .section { padding: 42px 0 56px; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 20px; }
+    .section-title { display: flex; align-items: center; gap: 13px; margin: 0; color: var(--forest); font-size: clamp(23px, 2.2vw, 30px); letter-spacing: -.045em; }
+    .section-title::before { content: ""; width: 5px; height: 28px; border-radius: 8px; background: var(--lime-deep); box-shadow: 0 0 13px rgba(124,170,37,.38); }
+    .section-note { margin: 0 0 2px; color: var(--muted); font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 21px; align-items: stretch; }
+    .card { min-width: 0; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 19px; background: #fff; box-shadow: 0 8px 24px rgba(33,59,25,.08); transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
+    .card:hover { transform: translateY(-4px); border-color: #b9dc69; box-shadow: 0 14px 34px rgba(33,59,25,.15), 0 0 0 1px rgba(201,250,72,.38); }
+    .article-visual { position: relative; height: 185px; flex: 0 0 auto; background-image: linear-gradient(0deg, rgba(5,28,16,.24), transparent 45%), url("./assets/electronics-card-contact-sheet.png"); background-size: 100% 100%, 200% auto; background-repeat: no-repeat; background-color: #173621; }
+    .visual-motor { background-position: center, left top; }
+    .visual-board { background-position: center, right top; }
+    .visual-power { background-position: center, left bottom; }
+    .visual-ai { background-position: center, right bottom; }
+    .card-body { display: flex; flex: 1; flex-direction: column; padding: 18px 20px 19px; }
+    .card-topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .tag { display: inline-flex; align-items: center; min-height: 25px; padding: 5px 10px; border: 1px solid #d8edaa; border-radius: 999px; background: #eff8d9; color: #24351b; font-size: 11px; line-height: 1; font-weight: 850; letter-spacing: .02em; }
+    .rating { color: var(--gold); font-size: 18px; line-height: 1; letter-spacing: -2px; white-space: nowrap; }
+    .card h3 { margin: 13px 0 9px; color: #171b18; font-size: 20px; line-height: 1.4; letter-spacing: -.035em; overflow-wrap: anywhere; }
+    .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; color: #69756a; font-size: 12px; line-height: 1.55; }
+    .meta-sep { color: #aab3a8; }
+    .sourceType { color: #667466; }
+    .lang { display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px; background: #eff5e6; color: #394839; font-size: 10px; font-weight: 800; }
+    .summary { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; min-height: 0; margin: 15px 0 0; color: #343b35; font-size: 15px; line-height: 1.68; }
+    .keywords { display: flex; flex-wrap: wrap; gap: 7px; margin: 17px 0 19px; }
+    .kw { display: inline-flex; align-items: center; min-height: 27px; padding: 5px 9px; border: 1px solid #d8e9bd; border-radius: 999px; background: #f6f9ef; color: #33402e; font-size: 12px; line-height: 1; font-weight: 700; }
+    .card-link { align-self: flex-start; margin-top: auto; color: #2f5027; font-size: 14px; font-weight: 800; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .card-link:hover { color: #628d12; }
+    .empty { grid-column: 1 / -1; padding: 42px 24px; border: 1px dashed #cbd7c1; border-radius: 18px; background: rgba(255,255,255,.75); color: #4e5b4e; text-align: center; font-size: 16px; }
+
+    #archiveSection { border-top: 1px solid #e3e9da; background: #f1f4e9; }
+    .archive-week { margin: 0; border-bottom: 1px solid #d8e1d0; }
+    .archive-week details > summary { list-style: none; cursor: pointer; padding: 17px 2px; color: #263326; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 16px; font-weight: 800; }
+    .archive-week details > summary::-webkit-details-marker { display: none; }
+    .archive-week details > summary::after { content: "상세보기 +"; color: #456b2f; font-size: 13px; font-weight: 750; white-space: nowrap; }
+    .archive-week details[open] > summary::after { content: "접기 −"; }
+    .archive-week .grid { padding: 0 0 22px; }
+    footer { padding: 28px 18px; background: #0b2417; color: #e3ebdf; text-align: center; font-size: 13px; }
+    .secret-trigger { appearance: none; border: 0; padding: 0; background: transparent; color: inherit; font: inherit; cursor: default; }
+
+    @media (max-width: 980px) {
+      .wrap { width: min(100% - 40px, 760px); }
+      .nav { align-items: flex-start; flex-direction: column; gap: 5px; padding: 12px 0 7px; }
+      .menu { width: 100%; justify-content: flex-start; }
+      .menu button { padding: 11px 9px; }
+      .menu button.active::after { left: 9px; right: 9px; }
+      .hero { min-height: 310px; }
+      .hero::before { background-position: center, 60% center; }
+      .grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 620px) {
+      .wrap { width: min(100% - 30px, 520px); }
+      .nav { gap: 4px; }
+      .brand { font-size: 15px; }
+      .menu button { padding: 10px 8px; font-size: 13px; }
+      .hero { min-height: 330px; }
+      .hero::before { background-image: linear-gradient(90deg, rgba(5,24,14,.97), rgba(6,29,16,.82) 60%, rgba(7,32,18,.46)), url("./assets/electronics-hero.png"); background-position: center, 58% center; }
+      .hero-inner { padding: 40px 0; }
+      .hero h1 { max-width: 540px; font-size: clamp(34px, 9vw, 46px); }
+      .schedule { font-size: 13px; }
+      .chip { min-height: 33px; font-size: 12px; }
+      .section { padding: 31px 0 40px; }
+      .section-head { align-items: flex-start; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+      .grid { grid-template-columns: 1fr; gap: 16px; }
+      .article-visual { height: 205px; }
+      .card-body { padding: 17px 18px 19px; }
+      .card h3 { font-size: 19px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="./" aria-label="HUROM Electronics Weekly 메인으로"><span class="brand-mark" aria-hidden="true"></span><span>HUROM</span><span>Electronics Weekly</span></a>
+      <nav class="menu" aria-label="기술 카테고리">
+        <button class="active" data-f="ALL">Weekly</button><button data-f="MOTOR">Motor</button><button data-f="CIRCUIT">Circuit</button><button data-f="COMPONENTS">Components</button><button data-f="AI">AI</button><button data-f="PCB">PCB Artwork</button><button data-f="SMPS">SMPS</button><button data-f="EMI">EMI</button><button data-f="FIRMWARE">Firmware</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">HUROM · ELECTRONICS INSIGHT</p>
+      <h1>주간 전장·제어 기술 동향 브리핑</h1>
+      <p class="schedule">매주 월요일 8시 업데이트</p>
+      <div class="chips">
+        <span class="chip" id="issue">전장 기술 TOP 30</span>
+        <span class="chip">업데이트 <span class="chip-value" id="ud">확인 중</span></span>
+        <span class="chip"><span class="chip-value" id="cnt">0건</span></span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title" id="st">This Week in Technology</h2><p class="section-note">Curated signals for home-appliance electronics &amp; control</p></div>
+        <div class="grid" id="cards"><div class="empty">자료를 불러오는 중입니다.</div></div>
+      </div>
+    </section>
+    <section class="section" id="archiveSection" hidden>
+      <div class="wrap"><div class="section-head"><h2 class="section-title">Previous Weeks</h2></div><div id="archiveWeeks"></div></div>
+    </section>
+  </main>
+
+  <footer>HUROM Electronics Weekly, Made by 휴롬R&amp;D본부 전장<button type="button" class="secret-trigger" id="manualUpdate" aria-label="주간 자료 수동 업데이트">제</button>어팀</footer>
+
+  <script>
+    let I = [], H = [];
+    const L = { ALL: 'This Week in Technology', MOTOR: 'Motor Control', CIRCUIT: 'Circuit Design', PCB: 'PCB Artwork / Altium', SMPS: 'SMPS Design', EMI: 'EMI / EMC', FIRMWARE: 'MCU Firmware', COMPONENTS: 'Components · Interfaces', AI: 'AI · Smart Appliances' };
+    const visualClass = { MOTOR: 'visual-motor', CIRCUIT: 'visual-board', PCB: 'visual-board', COMPONENTS: 'visual-board', SMPS: 'visual-power', EMI: 'visual-power', FIRMWARE: 'visual-board', AI: 'visual-ai' };
+    const e = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+
+    function fixCategory(item) {
+      const title = String(item.originalTitle || item.title || '').toLowerCase();
+      if (/반도체|semiconductor|chipset|\bchip\b|\bdram\b|\bnand\b|\bmemory\b|\bipm\b|\bigbt\b|power module|전력모듈|칩셋/i.test(title)) item.category = 'COMPONENTS';
+      else if (item.category === 'SMPS' && /(?:emi|emc)[\s\-_/]*(?:filter|필터)|(?:filter|필터)[\s\-_/]*(?:emi|emc)/i.test(title)) item.category = 'EMI';
+      return item;
+    }
+
+    function good(item) {
+      let summary = String(item.summary || '').trim();
+      const title = String(item.title || '').trim();
+      const normalized = value => value.toLowerCase().replace(/[^a-z0-9가-힣]/g, '');
+      summary = summary.replace(/\s*(?:\||｜|[-–—])\s*(?:에이빙|aving)\s*$/i, '').trim();
+      const source = String(item.source || '').trim();
+      if (source && summary.toLowerCase().endsWith(source.toLowerCase())) summary = summary.slice(0, -source.length).replace(/[\s|｜:：\-–—·]+$/, '').trim();
+      if (title && normalized(summary).startsWith(normalized(title))) summary = summary.slice(title.length).replace(/^[\s|｜:：\-–—·…"'“”]+/, '').trim();
+      item.summary = summary;
+      return !!summary && normalized(summary) !== normalized(title) && !summary.startsWith('본문 미리보기를 가져오지 못했습니다');
+    }
+
+    function card(item) {
+      const category = String(item.category || '').toUpperCase();
+      const image = visualClass[category] || 'visual-board';
+      const stars = '★'.repeat(Math.max(1, Math.min(5, Number(item.rating) || 1)));
+      return `<article class="card"><div class="article-visual ${image}" aria-hidden="true"></div><div class="card-body"><div class="card-topline"><span class="tag">${e(category)}</span><span class="rating" aria-label="관련도 ${stars.length}점">${stars}</span></div><h3>${e(item.title)}</h3><div class="meta"><span>${e(item.source)}</span><span class="meta-sep">·</span><span>${e((item.published || '').slice(0, 10))}</span><span class="meta-sep">·</span><span class="sourceType">${e(item.sourceType || '')}</span><span class="lang">${item.languageGroup === 'GLOBAL' ? 'EN' : 'KO'}</span></div><div class="summary">${e(item.summary || '')}</div><div class="keywords">${(item.keywords || []).map(keyword => `<span class="kw">#${e(keyword)}</span>`).join('')}</div><a class="card-link" href="${e(item.url)}" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>`;
+    }
+
+    function render(filter) {
+      const items = (filter === 'ALL' ? I : I.filter(item => item.category === filter)).slice().sort((a, b) => (Number(b.rating) || 1) - (Number(a.rating) || 1) || String(b.published || '').localeCompare(String(a.published || '')));
+      document.getElementById('st').textContent = L[filter] || filter;
+      document.getElementById('cnt').textContent = `${items.length}건`;
+      const cards = document.getElementById('cards');
+      cards.innerHTML = items.length ? items.map(card).join('') : '<div class="empty">자료 없음</div>';
+
+      const weeks = H.map(week => ({ ...week, items: (week.items || []).filter(item => filter === 'ALL' || item.category === filter) })).filter(week => week.items.length);
+      document.getElementById('archiveSection').hidden = !weeks.length;
+      document.getElementById('archiveWeeks').innerHTML = weeks.map(week => `<div class="archive-week"><details><summary>${e(week.week)} · ${week.items.length}건</summary><div class="grid">${week.items.map(card).join('')}</div></details></div>`).join('');
+    }
+
+    document.querySelectorAll('[data-f]').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-f]').forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+      render(button.dataset.f);
+    }));
+
+    document.getElementById('manualUpdate').addEventListener('click', async () => {
+      if (!window.confirm('주간 자료 업데이트를 지금 실행하시겠습니까?')) return;
+      const password = window.prompt('업데이트 승인 암호를 입력하세요.');
+      if (password === null) return;
+      try {
+        const response = await fetch('/api/trigger-update', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password }) });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || '요청 실패');
+        window.alert('업데이트를 요청했습니다. GitHub Actions에서 진행 상태를 확인할 수 있습니다.');
+      } catch (error) {
+        window.alert(`업데이트 요청에 실패했습니다: ${error.message}`);
+      }
+    });
+
+    Promise.all([
+      fetch(`./data/weekly.json?${Date.now()}`).then(response => response.json()),
+      fetch(`./data/archive.json?${Date.now()}`).then(response => response.ok ? response.json() : { weeks: [] }).catch(() => ({ weeks: [] })),
+    ]).then(([data, archive]) => {
+      I = (data.items || []).map(fixCategory).filter(good);
+      H = (archive.weeks || []).map(week => ({ ...week, items: (week.items || []).map(fixCategory).filter(good) }));
+      document.getElementById('issue').textContent = `전장 기술 TOP ${I.length}`;
+      document.getElementById('ud').textContent = (data.updated || '').slice(0, 10) || '확인 중';
+      render('ALL');
+    }).catch(() => {
+      document.getElementById('cards').innerHTML = '<div class="empty">자료를 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.</div>';
+    });
+  </script>
+</body>
+</html>
