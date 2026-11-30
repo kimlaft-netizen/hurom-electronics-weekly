@@ -1,6 +1,252 @@
 {
   "weeks": [
     {
+      "week": "2026-11-23",
+      "updated": "2026-11-23T00:28:27.225521+00:00",
+      "issueTitle": "전장 기술 TOP 13",
+      "items": [
+        {
+          "category": "MOTOR",
+          "title": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
+          "originalTitle": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
+          "source": "Tech Times",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "Dongwoon Anatech, the South Korean chipmaker best known for smartphone camera lens drivers, on Nov. 19 that it is developing 48V motor drivers, 48V eFuses and gate drivers for robots running on 12V and 48V power systems, but it gave no part numbers, sampling dates, revenue targets or named customers. The distance to cover is large: the company's published autofocus drivers list supply voltages of 2.3V to 3.6V and currents of roughly 100 to 120 milliamps, while humanoid joints increasingly run on 48V buses, a step of about 13 to 21 times in voltage, according to Buyers evaluating robot motor driver chips should read the announcement as a statement of intent, not a product launch. The Korean business outlet that Dongwoon has set up an Automotive and Robotics (A&R) Group led by Jin Park. Park said the company wants to become a key chip supplier that turns AI decisions into movement.",
+          "keywords": [
+            "motor",
+            "driver",
+            "gate drive",
+            "current sensing",
+            "mosfet",
+            "gate driver"
+          ],
+          "rating": 4,
+          "url": "https://www.techtimes.com/articles/331165/20261120/robot-motor-driver-chips-camera-chipmaker-dongwoon-anatech-plans-48v-parts-names-no-specs.htm",
+          "published": "2026-11-20T12:01:51+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
+          "originalTitle": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
+          "source": "경상일보",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "실링팬 브랜드 에어로웨이(Aeroway)가 주력 제품인 ‘실프(Sylph) X1~X7’과 ‘루미나(Lumina) L1~L4’ 모델에 BLDC 모터 기반의 저속 운전 기술과 저소음 설계를 적용했다고 밝혔다. 회사 측은 해당 제품의 1단 작동 소음이 약 17dB 수준이라고 설명했다. 최근 실링팬은 여름철 냉방 보조뿐 아니라 겨울철 난방 공기순환을 위한 용도로도 활용되고 있다. 이에 따라 장시간 가동하는 주거 환경에서는 최대 풍량뿐 아니라 낮은 단계에서의 작동 소음과 안정성도 제품 선택 시 고려 요소로 꼽힌다. 통상 실링팬의 성능은 최대 풍량이나 바람의 세기로 평가되기 쉽지만, 주거 공간에서 하루 종일 켜 두는 실제 사용 환경에서는 기준이 달라진다.",
+          "keywords": [
+            "bldc",
+            "모터",
+            "회로"
+          ],
+          "rating": 3,
+          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1072918",
+          "published": "2026-11-23T00:26:57+00:00"
+        },
+        {
+          "category": "CIRCUIT",
+          "title": "A Replacement PCB for the Echo Dot",
+          "originalTitle": "A Replacement PCB for the Echo Dot",
+          "source": "Hackaday",
+          "sourceType": "기술 블로그",
+          "languageGroup": "GLOBAL",
+          "summary": "The Amazon Echo and other voice-controlled home assistants provide so much promise of a style future of machines at your service. They would be a must-have accessory, were it not that they rely on the data centres of a large corporation that does not necessarily have your best interests at heart. But what if you like the Echo, but not the cloud? If you’re [ale1800], you take a 3rd generation Echo Dot, gut it, and put your own PCB inside to offer a local service The device keeps the Dot interface and microphone array, and connects to a Home Assistant server. As you’d imagine it needs a more powerful computer at its heart than a run-of-the-mill microcontroller, so it uses an ESP32-P4 application processor, with the usual ESP32-S3 companion for connectivity.",
+          "keywords": [
+            "microcontroller",
+            "firmware",
+            "bootloader",
+            "pcb",
+            "led"
+          ],
+          "rating": 3,
+          "url": "https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/",
+          "published": "2026-11-22T09:00:03+00:00"
+        },
+        {
+          "category": "AI",
+          "title": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
+          "originalTitle": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
+          "source": "Analytics Insight",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "AI analyzes machine data to detect early fault signs and predict possible equipment failures. Predictive maintenance reduces unexpected downtime, repair costs, and unnecessary part replacements. Smart factory tools help manufacturers improve equipment life, worker safety, and production efficiency. A sudden machine failure can stop a whole production line, hold up customer orders and push repair bills up within hours. For a factory, even a short break in work costs real money.",
+          "keywords": [
+            "motor",
+            "sensor",
+            "predictive maintenance"
+          ],
+          "rating": 3,
+          "url": "https://www.analyticsinsight.net/amp/story/artificial-intelligence/how-ai-powered-predictive-maintenance-is-transforming-modern-manufacturing",
+          "published": "2026-11-20T05:08:32+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
+          "originalTitle": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
+          "source": "비욘드포스트",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "등록번호 : 서울 아04642 / 등록일자 : 2017. 17 제호 : 비욘드포스트 / 발행인·편집인 : 유현희 / 정보보호책임자 : 황상욱 / 고충처리인 : 이순곤 대표전화 : 02-782-0365 / Email : news@beyondpost.co.kr (07262) 서울특별시 영등포구 선유로 114, 603호(양평동1가, 양평자이비즈타워) . mail to news@beyondpost.co.kr 「열린보도원칙」 당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정 보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다. 고충처리인 이순곤 02-782-0365 news@beyondpost.co.kr",
+          "keywords": [
+            "bldc",
+            "모터",
+            "가전"
+          ],
+          "rating": 3,
+          "url": "https://www.beyondpost.co.kr/view.php?ud=2026112009215442179aeda69934_30",
+          "published": "2026-11-20T00:26:02+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
+          "originalTitle": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 기초과학연구원(IBS)과 UNIST, POSTECH 공동 연구진이 2차원 반도체 기반 양자광원의 상온 발광 성능을 높였다. 연구팀은 상온에서 쉽게 퍼지는 엑시톤을 나노홀 구조에 가두고, 열처리로 과잉 전하를 줄여 빛 방출 조건을 개선했다. 그 결과 엑시톤 구속 효율은 약 98%, 발광 효율은 기존 대비 약 130배 높아졌다. 연구 결과는 3월 13일 국제학술지 사이언스 어드밴시스에 게재됐다.",
+          "keywords": [
+            "회로",
+            "반도체",
+            "통신"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24180",
+          "published": "2026-11-19T02:02:00+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
+          "originalTitle": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 한국재료연구원·부산대·항공대 공동 연구팀이 티타늄 기반 금속-유기 골격체(Ti-MOF)와 전기화학 기술을 결합해 섬유형 태양전지의 염료흡착 공정 시간을 16시간에서 30분으로 단축했다. 발전효율 7.06%를 확보하고 5,000회 굽힘과 20회 세탁 후에도 성능을 유지하는 내구성을 검증했으며, 웨어러블 기기와 스마트 의류의 자가발전 소자 실용화를 앞당길 것으로 기대된다. 한국재료연구원 연구자 8명이 엘스비어 선정 ‘2026 세계 최상위 2% 연구자’ 목록에 올랐다. 이 중 7명은 2년 연속 선정되며 금속·세라믹·복합소재 등 재료 분야에서의 국제 학술 경쟁력을 지속적으로 입증했다.",
+          "keywords": [
+            "반도체",
+            "센서",
+            "통신"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24177",
+          "published": "2026-11-19T02:00:00+00:00"
+        },
+        {
+          "category": "AI",
+          "title": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
+          "originalTitle": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "[편집자주]SDV(소프트웨어 정의 차량) 시대에는 MCU가 단순 제어장치를 넘어 OTA 업데이트, 사이버보안, 차량 통신, AI 처리까지 담당하는 핵심 플랫폼으로 진화하고 있다. 이런 가운데 ST마이크로일렉트로닉스(STMicroelectronics)가 출시한 Stellar P3E는 실시간 제어와 AI 추론 기능을 통합한 차량용 MCU로, Neural-ART 가속기와 xMemory를 통해 ECU 통합, 엣지 AI, 기능 안전을 지원한다. 이 제품을 통해 자동차 제조사는 비용 절감, 전력 효율 향상, 개발 기간 단축 효과를 기대할 수 있으며, 예측 유지보수와 가상 센서 같은 AI 기능 구현도 가능하다. 이에 본지는 11월26일 ‘차량용 전장 통합 제어와 Edge AI를 위한 차세대 MCU Stellar P3E’를 주제로 웨비나를 진행하는 손성배 ST 매니저와 만나 차세대 MCU인 ‘Stellar P3E’에 대해 자세히 들어보는 자리를 마련했다. ■ SDV(Software Defined Vehicle) 전환이 가속화되면서 차량용 MCU에 요구되는 역할은 과거와 비교해 어떻게 달라지고 있나 SDV로의 전환은 자동차의 기능을 개발하고 발전시키는 방식을 바꾸고 있다.",
+          "keywords": [
+            "모터",
+            "mcu",
+            "pcb",
+            "sensor",
+            "edge ai",
+            "predictive maintenance"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24157",
+          "published": "2026-11-17T06:43:00+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
+          "originalTitle": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. ST마이크로일렉트로닉스가 DSP와 엣지 AI 처리용 하드웨어 가속기를 탑재한 STM32H7P MCU를 출시했다. 520MHz Cortex-M7 코어에 HSP와 NPU 가속기를 통합해 FFT 처리는 5배, AI 추론은 15~40배 빠르게 동작한다. 산업용 디지털 전력·모터제어·상태모니터링 애플리케이션을 대상으로 2027년 1월 양산을 목표로 한다. ST마이크로일렉트로닉스가 STM32 마이크로컨트롤러 기반 엣지 AI 개발 환경을 통합하는 신규 툴 4종을 11월 말 출시한다.",
+          "keywords": [
+            "모터",
+            "모터제어",
+            "mcu",
+            "stm32",
+            "wi-fi",
+            "edge ai"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24152",
+          "published": "2026-11-17T01:48:00+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
+          "originalTitle": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
+          "source": "bmwblog",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "The Neue Klasse M3 (ZA0) runs a one-millisecond central computer, does ABS with its motors and regains about one lap in three on track. 838 hp (625 kW) and 1,200 Nm (885 lb-ft) from four electric motors, according to BMW’s preliminary figures, which makes it the most powerful M3 ever built. Before we drove prototypes at BMW’s Miramas proving ground in southern France, the BMW M engineers behind the car spent two hour-long workshops explaining how a four-motor sedan with a 100-kWh battery is supposed to feel like an M3. Power took up the least time. Most of the discussion was about the structure that ties the battery to both axles, a central computer that decides what each wheel does every millisecond, and M eDrive, a six-stage system with shift paddles, shift lights and a limiter for a car that has no gears.",
+          "keywords": [
+            "motor",
+            "driver",
+            "torque",
+            "gearbox",
+            "led"
+          ],
+          "rating": 3,
+          "url": "https://www.bmwblog.com/2026/11/16/electric-bmw-m3-specs-technology/",
+          "published": "2026-11-16T23:06:52+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
+          "originalTitle": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
+          "source": "Frontier India",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "Russia's Rostec has unveiled the DMР 2854, a 2.5 kW low-voltage electric motor designed for robotics, drones, and industrial machinery. Could this new development challenge established Chinese and Western suppliers in the growing market for high-performance electric drives? Russia’s Radioelectronic Technologies Concern (KRET), part of the state-owned Rostec Corporation, has introduced eight new models of compact electric motors designed for drones, robotic systems, and industrial equipment. These motors are intended for industrial equipment, robotic systems, and drones. The DMP 2854 motor received particular attention among them.",
+          "keywords": [
+            "bldc",
+            "pmsm",
+            "motor",
+            "torque",
+            "gearbox",
+            "wiring"
+          ],
+          "rating": 3,
+          "url": "https://frontierindia.com/russias-new-2-5-kw-motor-the-technology-behind-its-next-generation-of-robots/",
+          "published": "2026-11-16T02:50:00+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
+          "originalTitle": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
+          "source": "시사저널e",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "[시사저널e=고명훈 기자] LG이노텍이 스마트홈 카메라 등 가전·사물인터넷(IoT) 기기에 적용할 수 있는 차세대 복합통신 모듈 개발에 나서며 무선통신 부품 사업 경쟁력을 강화하고 있다. 기존 와이파이(Wi-Fi)와 블루투스(Bluetooth) 중심의 통신 기술에 저전력 네트워크 기술인 스레드(Thread)를 통합해 여러 스마트홈 기기 간 연결성을 높이는 것이 핵심이다. 모회사인 LG전자가 인공지능(AI) 기반 스마트홈 플랫폼과 가정용 로봇 개발에 속도를 내고 있단 점도 주목된다. 향후 홈로봇과 스마트가전 간 연동이 확대될 경우 LG이노텍의 무선통신 기술 역시 새로운 활용 기회를 확보할 수 있을 것으로 예상된다. 16일 전자업계에 따르면 LG이노텍은 와이파이·블루투스·스레드를 하나의 부품에 통합한 ‘스마트홈 카메라용 복합통신 모듈’ 개발을 완료했다.",
+          "keywords": [
+            "모터",
+            "반도체",
+            "가전",
+            "bluetooth",
+            "wi-fi",
+            "인공지능"
+          ],
+          "rating": 3,
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425061",
+          "published": "2026-11-16T02:20:29+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
+          "originalTitle": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "AMD가 AI 추론(Inference) 반도체 전문기업 Taalas 인수를 완료하며 AI 인프라 포트폴리오 강화에 나섰다. AMD는 17일 탈라스 인수 절차를 마무리했다고 발표했다. 이번 인수를 통해 AMD는 AI 추론용 전용 실리콘 기술과 엔지니어링 역량을 확보하고, 장기적인 AI 추론 제품 로드맵을 강화할 계획이다. 최근 생성형 AI 서비스 확산과 함께 AI 추론 수요가 빠르게 증가하는 가운데, AMD는 이번 인수가 특정 AI 워크로드에 최적화된 고효율 컴퓨팅 솔루션 개발에 기여할 것으로 기대하고 있다. AMD는 탈라스의 기술과 연구 인력을 확보함으로써 AI 모델 실행 단계에서 요구되는 성능과 전력 효율을 높일 수 있는 기반을 마련했다고 설명했다.",
+          "keywords": [
+            "반도체",
+            "통신"
+          ],
+          "rating": 2,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24172",
+          "published": "2026-11-18T07:01:43+00:00"
+        }
+      ]
+    },
+    {
       "week": "2026-11-15",
       "updated": "2026-11-15T23:30:20.024515+00:00",
       "issueTitle": "전장 기술 TOP 15",

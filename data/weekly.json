@@ -1,252 +1,254 @@
 {
-  "updated": "2026-11-23T00:28:27.225521+00:00",
-  "windowStart": "2026-11-16T00:28:27.225521+00:00",
-  "windowEnd": "2026-11-23T00:28:27.225521+00:00",
+  "updated": "2026-11-30T01:37:48.387161+00:00",
+  "windowStart": "2026-11-23T01:37:48.387161+00:00",
+  "windowEnd": "2026-11-30T01:37:48.387161+00:00",
   "issueTitle": "전장 기술 TOP 13",
   "searchedCandidates": 15,
   "languageBalance": {
-    "KR": 8,
-    "GLOBAL": 5
+    "KR": 7,
+    "GLOBAL": 6
   },
   "items": [
     {
-      "category": "MOTOR",
-      "title": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
-      "originalTitle": "Robot Motor Driver Chips: Camera Chipmaker Dongwoon Anatech Plans 48V Parts, Names No Specs",
-      "source": "Tech Times",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "Dongwoon Anatech, the South Korean chipmaker best known for smartphone camera lens drivers, on Nov. 19 that it is developing 48V motor drivers, 48V eFuses and gate drivers for robots running on 12V and 48V power systems, but it gave no part numbers, sampling dates, revenue targets or named customers. The distance to cover is large: the company's published autofocus drivers list supply voltages of 2.3V to 3.6V and currents of roughly 100 to 120 milliamps, while humanoid joints increasingly run on 48V buses, a step of about 13 to 21 times in voltage, according to Buyers evaluating robot motor driver chips should read the announcement as a statement of intent, not a product launch. The Korean business outlet that Dongwoon has set up an Automotive and Robotics (A&R) Group led by Jin Park. Park said the company wants to become a key chip supplier that turns AI decisions into movement.",
-      "keywords": [
-        "motor",
-        "driver",
-        "gate drive",
-        "current sensing",
-        "mosfet",
-        "gate driver"
-      ],
-      "rating": 4,
-      "url": "https://www.techtimes.com/articles/331165/20261120/robot-motor-driver-chips-camera-chipmaker-dongwoon-anatech-plans-48v-parts-names-no-specs.htm",
-      "published": "2026-11-20T12:01:51+00:00"
-    },
-    {
-      "category": "MOTOR",
-      "title": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
-      "originalTitle": "에어로웨이, 실프·루미나에 BLDC 모터 기반 저소음 설계 적용",
-      "source": "경상일보",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "실링팬 브랜드 에어로웨이(Aeroway)가 주력 제품인 ‘실프(Sylph) X1~X7’과 ‘루미나(Lumina) L1~L4’ 모델에 BLDC 모터 기반의 저속 운전 기술과 저소음 설계를 적용했다고 밝혔다. 회사 측은 해당 제품의 1단 작동 소음이 약 17dB 수준이라고 설명했다. 최근 실링팬은 여름철 냉방 보조뿐 아니라 겨울철 난방 공기순환을 위한 용도로도 활용되고 있다. 이에 따라 장시간 가동하는 주거 환경에서는 최대 풍량뿐 아니라 낮은 단계에서의 작동 소음과 안정성도 제품 선택 시 고려 요소로 꼽힌다. 통상 실링팬의 성능은 최대 풍량이나 바람의 세기로 평가되기 쉽지만, 주거 공간에서 하루 종일 켜 두는 실제 사용 환경에서는 기준이 달라진다.",
-      "keywords": [
-        "bldc",
-        "모터",
-        "회로"
-      ],
-      "rating": 3,
-      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1072918",
-      "published": "2026-11-23T00:26:57+00:00"
-    },
-    {
-      "category": "CIRCUIT",
-      "title": "A Replacement PCB for the Echo Dot",
-      "originalTitle": "A Replacement PCB for the Echo Dot",
-      "source": "Hackaday",
-      "sourceType": "기술 블로그",
-      "languageGroup": "GLOBAL",
-      "summary": "The Amazon Echo and other voice-controlled home assistants provide so much promise of a style future of machines at your service. They would be a must-have accessory, were it not that they rely on the data centres of a large corporation that does not necessarily have your best interests at heart. But what if you like the Echo, but not the cloud? If you’re [ale1800], you take a 3rd generation Echo Dot, gut it, and put your own PCB inside to offer a local service The device keeps the Dot interface and microphone array, and connects to a Home Assistant server. As you’d imagine it needs a more powerful computer at its heart than a run-of-the-mill microcontroller, so it uses an ESP32-P4 application processor, with the usual ESP32-S3 companion for connectivity.",
-      "keywords": [
-        "microcontroller",
-        "firmware",
-        "bootloader",
-        "pcb",
-        "led"
-      ],
-      "rating": 3,
-      "url": "https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/",
-      "published": "2026-11-22T09:00:03+00:00"
-    },
-    {
       "category": "AI",
-      "title": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
-      "originalTitle": "How AI-Powered Predictive Maintenance is Transforming Modern Manufacturing",
-      "source": "Analytics Insight",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "AI analyzes machine data to detect early fault signs and predict possible equipment failures. Predictive maintenance reduces unexpected downtime, repair costs, and unnecessary part replacements. Smart factory tools help manufacturers improve equipment life, worker safety, and production efficiency. A sudden machine failure can stop a whole production line, hold up customer orders and push repair bills up within hours. For a factory, even a short break in work costs real money.",
-      "keywords": [
-        "motor",
-        "sensor",
-        "predictive maintenance"
-      ],
-      "rating": 3,
-      "url": "https://www.analyticsinsight.net/amp/story/artificial-intelligence/how-ai-powered-predictive-maintenance-is-transforming-modern-manufacturing",
-      "published": "2026-11-20T05:08:32+00:00"
-    },
-    {
-      "category": "MOTOR",
-      "title": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
-      "originalTitle": "에스씨디, 고효율 히트펌프용 BLDC 모터 개발...국내외 친환경 가전 시장 진출 확대",
-      "source": "비욘드포스트",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "등록번호 : 서울 아04642 / 등록일자 : 2017. 17 제호 : 비욘드포스트 / 발행인·편집인 : 유현희 / 정보보호책임자 : 황상욱 / 고충처리인 : 이순곤 대표전화 : 02-782-0365 / Email : news@beyondpost.co.kr (07262) 서울특별시 영등포구 선유로 114, 603호(양평동1가, 양평자이비즈타워) . mail to news@beyondpost.co.kr 「열린보도원칙」 당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정 보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다. 고충처리인 이순곤 02-782-0365 news@beyondpost.co.kr",
-      "keywords": [
-        "bldc",
-        "모터",
-        "가전"
-      ],
-      "rating": 3,
-      "url": "https://www.beyondpost.co.kr/view.php?ud=2026112009215442179aeda69934_30",
-      "published": "2026-11-20T00:26:02+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
-      "originalTitle": "IBS, 반도체 전기이동 현상으로 흑연 성장 성공",
+      "title": "로옴, 최대 12A 출력 지원 강압 DC-DC 컨버터 IC 개발…AI·서버 전원 회로 소형화 지원",
+      "originalTitle": "로옴, 최대 12A 출력 지원 강압 DC-DC 컨버터 IC 개발…AI·서버 전원 회로 소형화 지원",
       "source": "e4ds news",
       "sourceType": "뉴스/검색",
       "languageGroup": "KR",
-      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 기초과학연구원(IBS)과 UNIST, POSTECH 공동 연구진이 2차원 반도체 기반 양자광원의 상온 발광 성능을 높였다. 연구팀은 상온에서 쉽게 퍼지는 엑시톤을 나노홀 구조에 가두고, 열처리로 과잉 전하를 줄여 빛 방출 조건을 개선했다. 그 결과 엑시톤 구속 효율은 약 98%, 발광 효율은 기존 대비 약 130배 높아졌다. 연구 결과는 3월 13일 국제학술지 사이언스 어드밴시스에 게재됐다.",
+      "summary": "로옴(ROHM)이 서버와 산업기기, 민생기기용 고전류 전원 솔루션을 겨냥한 신형 DC-DC 컨버터 IC를 출시했다. 로옴은 최대 12A 출력이 가능한 MOSFET 내장 동기정류 강압 DC-DC 컨버터 IC ‘BD9DA00MF’를 개발했다고 밝혔다. 신제품은 3.0×4.0mm 소형 패키지에 저온저항 MOSFET을 내장해 SoC와 CPU, FPGA 등 고전류를 요구하는 반도체에 안정적으로 전력을 공급할 수 있도록 설계됐다. 특히 로옴의 독자적인 고속 부하 응답 기술인 QuiCur™를 적용해 전압 변동을 최소화하고 시스템 안정성과 신뢰성을 높인 것이 특징이다. 최근 생성형 AI 확산과 전자기기 고성능화로 인해 전원 공급 장치에는 대전류 대응 능력과 고속 부하 응답 성능이 동시에 요구되고 있다.",
       "keywords": [
+        "mosfet",
         "회로",
+        "전원",
         "반도체",
+        "igbt",
         "통신"
       ],
-      "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24180",
-      "published": "2026-11-19T02:02:00+00:00"
+      "rating": 4,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24232",
+      "published": "2026-11-26T00:49:33+00:00"
     },
     {
       "category": "COMPONENTS",
-      "title": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
-      "originalTitle": "재료연, 텔루륨-셀레늄 합금 기반 차세대 단파적외선 이미지 센서 개발",
+      "title": "서울반도체, LCD로 DCI-P3 100%·3,000nit 구현 ‘WICOP Pixel’ 양산",
+      "originalTitle": "서울반도체, LCD로 DCI-P3 100%·3,000nit 구현 ‘WICOP Pixel’ 양산",
       "source": "e4ds news",
       "sourceType": "뉴스/검색",
       "languageGroup": "KR",
-      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 한국재료연구원·부산대·항공대 공동 연구팀이 티타늄 기반 금속-유기 골격체(Ti-MOF)와 전기화학 기술을 결합해 섬유형 태양전지의 염료흡착 공정 시간을 16시간에서 30분으로 단축했다. 발전효율 7.06%를 확보하고 5,000회 굽힘과 20회 세탁 후에도 성능을 유지하는 내구성을 검증했으며, 웨어러블 기기와 스마트 의류의 자가발전 소자 실용화를 앞당길 것으로 기대된다. 한국재료연구원 연구자 8명이 엘스비어 선정 ‘2026 세계 최상위 2% 연구자’ 목록에 올랐다. 이 중 7명은 2년 연속 선정되며 금속·세라믹·복합소재 등 재료 분야에서의 국제 학술 경쟁력을 지속적으로 입증했다.",
+      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 서울반도체가 2021년 1분기 매출 3,104억원, 영업이익 205억원, 당기순이익 245억원으로 창사 이래 1분기 최대의 실적을 달성했다. 서울반도체가 2021년 2분기 AM(자동차) 사업부가 2배 성장하는 등 전 사업부의 고른 성장에 힘입어 역대 최대 분기 매출을 기록했다. 글로벌 광반도체 전문기업 서울바이오시스(서울반도체 관계사)는 미국 최대 가정용 조명 회사인 파이트 일렉트로닉(Feit Electric, 이하 파이트)을 상대로 미국 캘리포니아 중부 연방지방법원에 특허침해 소송을 제기했다. 글로벌 광반도체 선도 기업인 서울반도체가 2023년 매출 기준 글로벌 백라이트 LED 시장에서 16.5%의 시장 점유율을 기록하며, 세계 백라이트 시장에서 최초로 1위를 차지하는 위업을 달성했다.",
       "keywords": [
         "반도체",
+        "led",
+        "lcd",
+        "백라이트",
+        "통신"
+      ],
+      "rating": 4,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24220",
+      "published": "2026-11-25T01:25:00+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "Digital CMTI rejection for magnetic current sensor outputs",
+      "originalTitle": "Digital CMTI rejection for magnetic current sensor outputs",
+      "source": "Texas Instruments",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "Learn how to remove CMTI distortion with a C2000™ microcontroller sending a gate driver its control signal and sensing the TMCS output. Learn how to remove CMTI distortion with a C2000™ microcontroller sending a gate driver its control signal and sensing the TMCS output. Learn how to remove CMTI distortion with a C2000™ microcontroller sending a gate driver its control signal and sensing the TMCS output.",
+      "keywords": [
+        "driver",
+        "gate drive",
+        "gate driver",
+        "microcontroller",
+        "sensor",
+        "current sensor"
+      ],
+      "rating": 4,
+      "url": "https://www.ti.com/ko-kr/design-development/educational-resources/video/6408779909112",
+      "published": "2026-11-24T19:48:44+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "Another Split Flap Display You Can Print Yourself",
+      "originalTitle": "Another Split Flap Display You Can Print Yourself",
+      "source": "Hackaday",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "Split flap displays were once widely popular in everything from airport terminal displays to alarm clocks. Now they’re a little bit out of vogue in the mainstream, but that doesn’t mean you can’t play with them yourself. If the idea of building a big split flap display lights you up, consider the OpenFlaps project from [Ivan]. As the name implies, OpenFlaps is an open-source design for a 3D-printed split flap display. The brain of the build is a Raspberry Pi Pico W, which keeps time, coordinates flap movements, and serves up a Wi-Fi web interface for control.",
+      "keywords": [
+        "motor",
+        "microcontroller",
+        "display",
+        "terminal",
+        "sensor",
+        "wi-fi"
+      ],
+      "rating": 3,
+      "url": "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/",
+      "published": "2026-11-26T21:00:00+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "ams OSRAM, 삼성디스플레이와 전략적 협력…삼성디스플레이, 2억1,000만 유로 지분 투자",
+      "originalTitle": "ams OSRAM, 삼성디스플레이와 전략적 협력…삼성디스플레이, 2억1,000만 유로 지분 투자",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "ams OSRAM이 삼성디스플레이(Samsung Display)와 차세대 디스플레이용 초소형 마이크로LED 기술 개발 및 상용화를 위한 전략적 파트너십을 체결했다. ams OSRAM은 26일 삼성디스플레이와 공동 개발 계약을 체결하고 차세대 초소형 마이크로LED 기술 개발을 추진한다고 밝혔다. 이번 협력에는 삼성디스플레이의 2억1,000만 유로 규모 전략적 지분 투자도 포함됐다. 양사는 ams OSRAM의 첨단 에피택시 기술과 LED 초소형화, 8인치 LED 양산 역량에 삼성디스플레이의 독자적인 전사(Transfer) 기술을 결합해 차세대 디스플레이 시장 공략에 나설 계획이다. 이번 협력의 핵심은 디스플레이용 초소형 마이크로LED 기술 공동 개발과 상용화다.",
+      "keywords": [
+        "emi",
+        "led",
+        "display",
+        "디스플레이",
         "센서",
         "통신"
       ],
       "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24177",
-      "published": "2026-11-19T02:00:00+00:00"
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24233",
+      "published": "2026-11-26T00:54:46+00:00"
+    },
+    {
+      "category": "FIRMWARE",
+      "title": "마이크로칩, AVR SD MCU에 UL 부품 승인…IEC 60,730 Class C 인증 간소화",
+      "originalTitle": "마이크로칩, AVR SD MCU에 UL 부품 승인…IEC 60,730 Class C 인증 간소화",
+      "source": "e4ds news",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 마이크로칩테크놀로지와 일렉트로비트가 차량용 하드웨어와 AUTOSAR 소프트웨어를 사전 통합한 협력 솔루션을 공개했다. EB tresos 기반 MCAL 소프트웨어로 완성차·티어1 공급업체의 개발 공수를 단축하고 시장 출시 기간을 앞당길 수 있다. 양사는 ‘코드형 통합’ 자동화 방식으로 통합 리스크를 낮추면서 아시아 이륜차 시장부터 지원을 시작한다. 마이크로칩테크놀로지가 우주 애플리케이션용 내방사선 쿼츠 오실레이터 ‘LX-820’을 출시했다.",
+      "keywords": [
+        "mcu",
+        "회로",
+        "통신"
+      ],
+      "rating": 3,
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24231",
+      "published": "2026-11-26T00:31:00+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "Daisy Chaining Stepper Motors",
+      "originalTitle": "Daisy Chaining Stepper Motors",
+      "source": "Hackaday",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "Let’s say you want to control a whole bunch of stepper motors. You can use a multi-channel controller board, or whip something up with a microcontroller or two. Or, you could look at [Josh Rogan’s] design for a system of daisy chainable stepper motors that can all be controlled together. The idea is simple enough—give each stepper motor a smart controller that can accept commands and also pass them on to other units in a daisy chain. It’s not unlike the idea behind addressable LED strings, but with stepper motors instead.",
+      "keywords": [
+        "sensorless",
+        "foc",
+        "motor",
+        "driver",
+        "microcontroller",
+        "firmware"
+      ],
+      "rating": 3,
+      "url": "https://hackaday.com/2026/11/25/daisy-chaining-stepper-motors/",
+      "published": "2026-11-25T21:00:00+00:00"
     },
     {
       "category": "AI",
-      "title": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
-      "originalTitle": "[인터뷰] 손성배 ST 매니저, “SDV·전동화 시대, ECU 통합·Edge AI 구현 지원”",
-      "source": "e4ds news",
+      "title": "[재계] 세탁기 모터가 AI 로봇 관절로···류재철의 37년 기술이 지능으로",
+      "originalTitle": "[재계] 세탁기 모터가 AI 로봇 관절로···류재철의 37년 기술이 지능으로",
+      "source": "여성경제신문",
       "sourceType": "뉴스/검색",
       "languageGroup": "KR",
-      "summary": "[편집자주]SDV(소프트웨어 정의 차량) 시대에는 MCU가 단순 제어장치를 넘어 OTA 업데이트, 사이버보안, 차량 통신, AI 처리까지 담당하는 핵심 플랫폼으로 진화하고 있다. 이런 가운데 ST마이크로일렉트로닉스(STMicroelectronics)가 출시한 Stellar P3E는 실시간 제어와 AI 추론 기능을 통합한 차량용 MCU로, Neural-ART 가속기와 xMemory를 통해 ECU 통합, 엣지 AI, 기능 안전을 지원한다. 이 제품을 통해 자동차 제조사는 비용 절감, 전력 효율 향상, 개발 기간 단축 효과를 기대할 수 있으며, 예측 유지보수와 가상 센서 같은 AI 기능 구현도 가능하다. 이에 본지는 11월26일 ‘차량용 전장 통합 제어와 Edge AI를 위한 차세대 MCU Stellar P3E’를 주제로 웨비나를 진행하는 손성배 ST 매니저와 만나 차세대 MCU인 ‘Stellar P3E’에 대해 자세히 들어보는 자리를 마련했다. ■ SDV(Software Defined Vehicle) 전환이 가속화되면서 차량용 MCU에 요구되는 역할은 과거와 비교해 어떻게 달라지고 있나 SDV로의 전환은 자동차의 기능을 개발하고 발전시키는 방식을 바꾸고 있다.",
+      "summary": "세탁기 통을 돌리던 모터 기술이 인공지능(AI) 로봇의 관절을 움직이는 기술로 진화하고 있다. AI의 판단을 실제 움직임으로 구현하는 피지컬 AI 시대가 열리면서 LG전자가 수십 년간 축적해 온 모터와 정밀제어 기술의 산업적 가치가 커지고 있는 것이다. 이러한 기술 확장의 중심에는 세탁기 연구원으로 입사해 LG전자 최고경영자(CEO)에 오른 류재철 사장이 있다. 25일 대한전자공학회에 따르면 류 사장은 생활가전 기술 개발과 글로벌 경쟁력 강화에 기여한 공로로 전날 2026년도 대한전자공학대상 수상자로 선정됐다. 전자·정보·통신 분야에서 탁월한 업적을 거둔 인물에게 수여하는 상으로 삼성전자가 후원한다.",
       "keywords": [
         "모터",
-        "mcu",
-        "pcb",
-        "sensor",
-        "edge ai",
-        "predictive maintenance"
-      ],
-      "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24157",
-      "published": "2026-11-17T06:43:00+00:00"
-    },
-    {
-      "category": "MOTOR",
-      "title": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
-      "originalTitle": "ST, 100V GANSPIN 모터 드라이버 3종 출시",
-      "source": "e4ds news",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. ST마이크로일렉트로닉스가 DSP와 엣지 AI 처리용 하드웨어 가속기를 탑재한 STM32H7P MCU를 출시했다. 520MHz Cortex-M7 코어에 HSP와 NPU 가속기를 통합해 FFT 처리는 5배, AI 추론은 15~40배 빠르게 동작한다. 산업용 디지털 전력·모터제어·상태모니터링 애플리케이션을 대상으로 2027년 1월 양산을 목표로 한다. ST마이크로일렉트로닉스가 STM32 마이크로컨트롤러 기반 엣지 AI 개발 환경을 통합하는 신규 툴 4종을 11월 말 출시한다.",
-      "keywords": [
-        "모터",
-        "모터제어",
-        "mcu",
-        "stm32",
-        "wi-fi",
-        "edge ai"
-      ],
-      "rating": 3,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24152",
-      "published": "2026-11-17T01:48:00+00:00"
-    },
-    {
-      "category": "MOTOR",
-      "title": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
-      "originalTitle": "838 hp, Four Motors And A Battery Bolted To Both Axles: How The Electric BMW M3 Really Works",
-      "source": "bmwblog",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "The Neue Klasse M3 (ZA0) runs a one-millisecond central computer, does ABS with its motors and regains about one lap in three on track. 838 hp (625 kW) and 1,200 Nm (885 lb-ft) from four electric motors, according to BMW’s preliminary figures, which makes it the most powerful M3 ever built. Before we drove prototypes at BMW’s Miramas proving ground in southern France, the BMW M engineers behind the car spent two hour-long workshops explaining how a four-motor sedan with a 100-kWh battery is supposed to feel like an M3. Power took up the least time. Most of the discussion was about the structure that ties the battery to both axles, a central computer that decides what each wheel does every millisecond, and M eDrive, a six-stage system with shift paddles, shift lights and a limiter for a car that has no gears.",
-      "keywords": [
-        "motor",
-        "driver",
-        "torque",
-        "gearbox",
-        "led"
-      ],
-      "rating": 3,
-      "url": "https://www.bmwblog.com/2026/11/16/electric-bmw-m3-specs-technology/",
-      "published": "2026-11-16T23:06:52+00:00"
-    },
-    {
-      "category": "MOTOR",
-      "title": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
-      "originalTitle": "Russia’s New 2.5 kW Motor: The Technology Behind Its Next Generation of Robots",
-      "source": "Frontier India",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "GLOBAL",
-      "summary": "Russia's Rostec has unveiled the DMР 2854, a 2.5 kW low-voltage electric motor designed for robotics, drones, and industrial machinery. Could this new development challenge established Chinese and Western suppliers in the growing market for high-performance electric drives? Russia’s Radioelectronic Technologies Concern (KRET), part of the state-owned Rostec Corporation, has introduced eight new models of compact electric motors designed for drones, robotic systems, and industrial equipment. These motors are intended for industrial equipment, robotic systems, and drones. The DMP 2854 motor received particular attention among them.",
-      "keywords": [
-        "bldc",
-        "pmsm",
-        "motor",
-        "torque",
-        "gearbox",
-        "wiring"
-      ],
-      "rating": 3,
-      "url": "https://frontierindia.com/russias-new-2-5-kw-motor-the-technology-behind-its-next-generation-of-robots/",
-      "published": "2026-11-16T02:50:00+00:00"
-    },
-    {
-      "category": "COMPONENTS",
-      "title": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
-      "originalTitle": "진화한 LG이노텍 '스마트홈 통신모듈', LG전자 홈로봇에 탑재될까",
-      "source": "시사저널e",
-      "sourceType": "뉴스/검색",
-      "languageGroup": "KR",
-      "summary": "[시사저널e=고명훈 기자] LG이노텍이 스마트홈 카메라 등 가전·사물인터넷(IoT) 기기에 적용할 수 있는 차세대 복합통신 모듈 개발에 나서며 무선통신 부품 사업 경쟁력을 강화하고 있다. 기존 와이파이(Wi-Fi)와 블루투스(Bluetooth) 중심의 통신 기술에 저전력 네트워크 기술인 스레드(Thread)를 통합해 여러 스마트홈 기기 간 연결성을 높이는 것이 핵심이다. 모회사인 LG전자가 인공지능(AI) 기반 스마트홈 플랫폼과 가정용 로봇 개발에 속도를 내고 있단 점도 주목된다. 향후 홈로봇과 스마트가전 간 연동이 확대될 경우 LG이노텍의 무선통신 기술 역시 새로운 활용 기회를 확보할 수 있을 것으로 예상된다. 16일 전자업계에 따르면 LG이노텍은 와이파이·블루투스·스레드를 하나의 부품에 통합한 ‘스마트홈 카메라용 복합통신 모듈’ 개발을 완료했다.",
-      "keywords": [
-        "모터",
-        "반도체",
+        "회로",
         "가전",
-        "bluetooth",
-        "wi-fi",
-        "인공지능"
+        "감속기",
+        "인공지능",
+        "센서"
       ],
       "rating": 3,
-      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425061",
-      "published": "2026-11-16T02:20:29+00:00"
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261585",
+      "published": "2026-11-25T09:00:00+00:00"
+    },
+    {
+      "category": "CIRCUIT",
+      "title": "휴롬, 착즙기에 초고속 블렌더 결합…건강 생활가전의 경계 허문다",
+      "originalTitle": "휴롬, 착즙기에 초고속 블렌더 결합…건강 생활가전의 경계 허문다",
+      "source": "한국경제",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "KR",
+      "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 코웨이, 온열 안마에 화재 확산까지 막는다…비렉스 매트리스, 겨울 꿀잠 파트너 겨울철 추위로 굳어진 근육을 풀어주는 온열 안마 기능부터 화재 확산을 늦추는 난연 소재까지 매트리스의 기능이 확대되고 있다. 코웨이는 겨울철 수면 환경에 맞춰 온열 마사지 기능을 갖춘 ‘비렉스 M시리즈 안마 매트리스... 세라젬, AI 기반 헬스케어로 CES 혁신상 9관왕, 시니어 소파·펫테크…미래 주거 선보여 세라젬이 세계 최대 IT·가전 전시회 ‘CES 2027’에서 ‘AI 웰니스 홈’ 등 8개 제품으로 혁신상 9개를 받았다.CES 주관사인 미국 소비자기술협회(CTA)가 공개한 수상 명단과 주요 기업의 발표를 종합하면 ... 에이스침대, 1㎜ 두께에 온도는 99단계로 조절…'닥터스 온열매트'로 겨울밤 포근하게 날이 쌀쌀해지면서 집 안의 필요한 곳만 집중적으로 데우는 ‘부분 난방’에 대한 관심이 커지고 있다.",
+      "keywords": [
+        "가전",
+        "착즙기",
+        "블렌더"
+      ],
+      "rating": 3,
+      "url": "https://www.hankyung.com/article/2026112586581",
+      "published": "2026-11-25T07:09:53+00:00"
+    },
+    {
+      "category": "MOTOR",
+      "title": "Toshiba Launches Isolation Amplifiers That Contribute to Higher Precision and Improved Safety in Industrial Motor Drive Systems",
+      "originalTitle": "Toshiba Launches Isolation Amplifiers That Contribute to Higher Precision and Improved Safety in Industrial Motor Drive Systems",
+      "source": "Yahoo Finance",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "―High-Precision Current Sensing with High SNR― Toshiba Electronic Devices & Storage Corporation (\"Toshiba\") has launched the \"DCA121x02 Series\" of analog-output[1] isolation amplifiers for motor drive systems used in servo amplifiers, industrial robots, and other industrial equipment. The two products in the series achieve a high signal-to-noise ratio (SNR[2]) of 85dB (typ.). Volume shipments start today. ,\" which incorporates Toshiba's proprietary overcurrent high-speed feedback function[3]. Customers requiring high-precision current measurement can use either product, while customers with systems that require high-speed overcurrent detection can select DCA121102.",
+      "keywords": [
+        "motor",
+        "current sensing",
+        "creepage",
+        "overcurrent"
+      ],
+      "rating": 3,
+      "url": "https://finance.yahoo.com/technology/articles/toshiba-launches-isolation-amplifiers-contribute-020000252.html",
+      "published": "2026-11-24T02:00:00+00:00"
+    },
+    {
+      "category": "CIRCUIT",
+      "title": "STM32H5Ex/Fx: The 1st STM32H5 with a Chrom-ART2 accelerator makes UI single-chip designs more impressive and efficient",
+      "originalTitle": "STM32H5Ex/Fx: The 1st STM32H5 with a Chrom-ART2 accelerator makes UI single-chip designs more impressive and efficient",
+      "source": "STMicroelectronics",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "are the first STM32 to feature Chrom-ART2. The new 2D accelerator builds on the initial Chrom-ART to support more effects, more color formats, and new automations, thanks in part to a list of commands developers can use to optimize their operations. The new MCUs also feature a sizable increase in flash and RAM, with the latest devices offering 4 MB and 1.5 MB, respectively, more than double what the previous STM32H5 devices offered. Consequently, engineers can now create new single-chip designs with displays that go up to 600 x 480 and use two 16-bit-per-pixel framebuffers, thereby significantly simplifying PCB layout and reducing the bill of materials. Chrom-ART is a 2D accelerator (DMA2D) for image manipulation.",
+      "keywords": [
+        "motor",
+        "microcontroller",
+        "stm32",
+        "pcb",
+        "speed control",
+        "display"
+      ],
+      "rating": 3,
+      "url": "https://blog.st.com/stm32h5/",
+      "published": "2026-11-23T08:00:00+00:00"
     },
     {
       "category": "COMPONENTS",
-      "title": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
-      "originalTitle": "AMD, AI 추론 반도체 기업 탈라스 인수 완료…AI 인퍼런스 로드맵 강화",
+      "title": "SDV 시대의 엣지 커넥티비티: 카메라와 디스플레이 연결을 위한 개방형 표준 ASA Motion Link(ASA-ML)",
+      "originalTitle": "SDV 시대의 엣지 커넥티비티: 카메라와 디스플레이 연결을 위한 개방형 표준 ASA Motion Link(ASA-ML)",
       "source": "e4ds news",
       "sourceType": "뉴스/검색",
       "languageGroup": "KR",
-      "summary": "AMD가 AI 추론(Inference) 반도체 전문기업 Taalas 인수를 완료하며 AI 인프라 포트폴리오 강화에 나섰다. AMD는 17일 탈라스 인수 절차를 마무리했다고 발표했다. 이번 인수를 통해 AMD는 AI 추론용 전용 실리콘 기술과 엔지니어링 역량을 확보하고, 장기적인 AI 추론 제품 로드맵을 강화할 계획이다. 최근 생성형 AI 서비스 확산과 함께 AI 추론 수요가 빠르게 증가하는 가운데, AMD는 이번 인수가 특정 AI 워크로드에 최적화된 고효율 컴퓨팅 솔루션 개발에 기여할 것으로 기대하고 있다. AMD는 탈라스의 기술과 연구 인력을 확보함으로써 AI 모델 실행 단계에서 요구되는 성능과 전력 효율을 높일 수 있는 기반을 마련했다고 설명했다.",
+      "summary": "당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다. 고충처리인 강정규 070-4699-5321 , news@e4ds.com (주)채널5코리아 | 서울 금천구 디지털로 178 가산퍼블릭 A동 1824호 | 사업자등록번호 : 113-86-36448 | 대표자 : 명세환 청소년보호책임자 : 장은성 | 발행인, 편집인 : 명세환 | 전화 : 02-866-9957 등록번호 : 서울특별시 아 01366 | 등록일 : 2010년 10월 40일 | 제보메일 : news@e4ds.com 본 콘텐츠의 저작권은 e4ds 뉴스 또는 제공처에 있으며 이를 무단 이용하는 경우 저작권법 등에 따라 법적책임을 질 수 있습니다 (주)채널5코리아 · 서울 금천구 디지털로 178 가산퍼블릭 A동 1824호 청소년보호책임자 장은성 · 발행인, 편집인 명세환 · 전화 02-866-9957 등록번호 서울특별시 아 01366 · 등록일 2010년 10월 40일",
       "keywords": [
-        "반도체",
-        "통신"
+        "디스플레이"
       ],
-      "rating": 2,
-      "url": "https://www.e4ds.com/sub_view.asp?idx=24172",
-      "published": "2026-11-18T07:01:43+00:00"
+      "rating": 1,
+      "url": "https://www.e4ds.com/webinar_detail.asp?idx=1048",
+      "published": "2026-11-30T01:33:22+00:00"
+    },
+    {
+      "category": "COMPONENTS",
+      "title": "Why do TTL logic gates specify two input voltage limits instead of a single switching threshold?",
+      "originalTitle": "Why do TTL logic gates specify two input voltage limits instead of a single switching threshold?",
+      "source": "Electrical Engineering Stack Exchange",
+      "sourceType": "뉴스/검색",
+      "languageGroup": "GLOBAL",
+      "summary": "Electrical Engineering Stack Exchange",
+      "keywords": [
+        "switch"
+      ],
+      "rating": 1,
+      "url": "https://electronics.stackexchange.com/questions/774267/why-do-ttl-logic-gates-specify-two-input-voltage-limits-instead-of-a-single-swit",
+      "published": "2026-11-27T00:07:05+00:00"
     }
   ]
 }
