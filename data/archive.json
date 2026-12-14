@@ -1,6 +1,233 @@
 {
   "weeks": [
     {
+      "week": "2026-12-07",
+      "updated": "2026-12-07T01:29:09.961764+00:00",
+      "issueTitle": "전장 기술 TOP 12",
+      "items": [
+        {
+          "category": "FIRMWARE",
+          "title": "Cogless – An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
+          "originalTitle": "Cogless – An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
+          "source": "CNX Software",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "CNX Software – Embedded Systems News Reviews, tutorials and the latest news about embedded systems, IoT, open-source hardware, SBC's, microcontrollers, processors, and more Cogless is an open-source hardware brushless ESC (Electronic Speed Controller) built around the WCH CH32M007 RISC-V motor control MCU, which integrates a three-phase 48 V gate pre-driver, a current amplifier, and comparators wired to the PWM timer’s break input, so everything is controlled through one chip. The board also features six MOSFETs and a few passives on a 45 x 40 mm, 4-layer board that can be powered by a 2S to 4S LiPo battery. It was designed to offer an open-source alternative to closed firmware and mostly undocumented hobby ESCs. with the KiCad hardware design files released under CERN-OHL-S v2 and the firmware under GPL-3.0, with a commercial licence available. The current firmware supports the followin",
+          "keywords": [
+            "bldc",
+            "motor",
+            "driver",
+            "gate drive",
+            "current sensing",
+            "mosfet"
+          ],
+          "rating": 4,
+          "url": "https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu/",
+          "published": "2026-12-04T04:31:12+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "모터 없이 인버터 검증…플레코, 전기차 시험기술 생활가전으로 넓혔다",
+          "originalTitle": "모터 없이 인버터 검증…플레코, 전기차 시험기술 생활가전으로 넓혔다",
+          "source": "전자신문",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "전력전자 시스템 설계·개발 전문기업 플레코(PLECKO)가 글로벌 가전·전자 기업에 'e-Motor Emulator(DME)'를 공급했다. DME는 에어컨·세탁기 등 생활가전에 탑재되는 인버터 성능과 동작 특성을 시험하는 데 사용된다. 플레코는 생활가전용 인버터 개발·검증에 모터 에뮬레이터가 도입된 것은 국내 처음이라고 소개했다. 전기차에 사용되던 시험 기술을 가전 개발에 적용한 사례다. 모터 에뮬레이터는 실제 모터를 연결하지 않고 다양한 모터 전기적 특성을 모사해 인버터를 시험하는 장비다.",
+          "keywords": [
+            "motor",
+            "모터",
+            "전원",
+            "가전"
+          ],
+          "rating": 4,
+          "url": "https://www.etnews.com/20261202000396",
+          "published": "2026-12-02T07:00:00+00:00"
+        },
+        {
+          "category": "CIRCUIT",
+          "title": "A Look At The TMC2208 Stepper Driver Die",
+          "originalTitle": "A Look At The TMC2208 Stepper Driver Die",
+          "source": "Hackaday",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "The TMC2208 from 2018 was a pretty big leap forward for stepper drivers, bringing nice features such as silent operation. When [electronupdate] recently killed one of them due to an over-voltage accident he figured that he might as well use the opportunity to and see all the shiny metal-and-silicon bits inside. On the initial metal layer shot a lot of its organization is already quite obvious, with the four big MOSFET structures at the top, followed by the driver logic blocks below it. Following that there is a programmable section and finally the analog section with power management and clocks. Removing the metal layer shows the four MOSFET drivers in their full glory, as well as various details in the analog section.",
+          "keywords": [
+            "motor",
+            "driver",
+            "mosfet"
+          ],
+          "rating": 3,
+          "url": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
+          "published": "2026-12-04T16:30:00+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "Precision Under Pressure: How Next-Gen Motor Control and Tactile Feedback Loops Enable Assembly by Feel",
+          "originalTitle": "Precision Under Pressure: How Next-Gen Motor Control and Tactile Feedback Loops Enable Assembly by Feel",
+          "source": "Bisinfotech",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "By navigating our site, you agree to allow us to use cookies, in accordance with our For decades, the golden rule of industrial automation was absolute environmental rigidity. If a robotic manipulator needed to insert a wiring harness into an automotive junction box, press-fit a bearing into a housing, or seat a delicate flex circuit onto a smartphone motherboard, engineers spent months designing custom fixtures, vibratory bowl feeders, and high-precision jigs. The machine itself remained fundamentally blind and numb. It executed a deterministic kinematic trajectory-moving from coordinate A to coordinate B at a pre-programmed velocity-entirely oblivious to whether a component was misaligned by half a millimeter, whether a burr obstructed a bore, or whether excessive insertion force was crushing a fragile connector. When tolerances drifted, parts snapped, lines halted, and scrap rates cli",
+          "keywords": [
+            "bldc",
+            "pmsm",
+            "foc",
+            "motor",
+            "driver",
+            "gate drive"
+          ],
+          "rating": 3,
+          "url": "https://www.bisinfotech.com/precision-under-pressure-how-next-gen-motor-control-and-tactile-feedback-loops-enable-assembly-by-feel/",
+          "published": "2026-12-04T11:53:45+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "세미콘 코리아 2027, 역대 최대 규모 개최…AI·반도체 미래 기술 총집결",
+          "originalTitle": "세미콘 코리아 2027, 역대 최대 규모 개최…AI·반도체 미래 기술 총집결",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "글로벌 반도체 산업의 최신 기술과 미래 전략을 한자리에서 확인할 수 있는 세미콘 코리아 2027(SEMICON Korea 2027)이 내년 2월 서울에서 열린다. 국제반도체장비재료협회(SEMI)는 세미콘 코리아 2027을 2027년 2월 17일부터 19일까지 서울 코엑스와 웨스틴 서울 파르나스, 그랜드 인터컨티넨탈 서울 파르나스에서 개최한다고 밝혔다. 이번 행사는 ‘TRANSFORM TOMORROW, Together We Lead’를 주제로 진행되며, AI와 미래 첨단 산업을 이끌 차세대 반도체 기술과 글로벌 공급망 협력을 집중 조명한다. 전 세계 550여 개 기업이 2,600개 부스 규모로 참가하며, 약 7만5,000명 이상의 산업 관계자가 행사장을 찾을 것으로 예상된다. 행사에는 삼성전자와 SK하이닉스를 비롯해 글로벌 반도체 기업과 AI 애플리케이션 기업, 소재·부품·장비(소부장) 기업들이 참가해 차세대 기술 전략을 소개할 예정이다.",
+          "keywords": [
+            "반도체",
+            "인공지능",
+            "디스플레이",
+            "통신"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24279",
+          "published": "2026-12-02T05:22:12+00:00"
+        },
+        {
+          "category": "MOTOR",
+          "title": "Can Magnet-Free Motors Reduce India's Dependence On China's Rare Earth Magnets Supply Chain?",
+          "originalTitle": "Can Magnet-Free Motors Reduce India's Dependence On China's Rare Earth Magnets Supply Chain?",
+          "source": "Saur Energy",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "By clicking the button, I accept the , as well as consent to the processing of personal data. India's dependence on rare earth permanent magnets remains a concern for its electric mobility and advanced manufacturing sectors. While the government is working to establish domestic magnet manufacturing, companies are also exploring motor technologies that eliminate the need for these materials. One such company is Vimag Labs, which is developing a proprietary magnetic-free motor technology called the Virtual Magnet Motor. The technology replaces permanent rare earth magnets with electromagnets and aims to deliver comparable performance without using rare earth materials.",
+          "keywords": [
+            "bldc",
+            "pmsm",
+            "motor",
+            "pcb",
+            "torque",
+            "led"
+          ],
+          "rating": 3,
+          "url": "https://www.saurenergy.com/solar-energy-news/can-magnet-free-motors-reduce-indias-dependence-on-chinas-rare-earth-magnets-supply-chain-12856480",
+          "published": "2026-12-01T10:32:19+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "마우저, 보쉬 BMI423 IMU 공급…저전력·온센서 기능 탑재",
+          "originalTitle": "마우저, 보쉬 BMI423 IMU 공급…저전력·온센서 기능 탑재",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 마우저 일렉트로닉스가 산업용 AI 및 머신러닝 기술을 다룬 자동화 리소스 센터를 공개했다. 마우저 일렉트로닉스가 후원하는 ‘2026 미래를 여는 설계 콘테스트’의 결선 진출팀이 확정됐다. 항공우주, 자동차, 의료, 로보틱스 등 7개 분야에서 AI 헬리콥터 착륙 시스템, 이중화 없는 전자식 조향계, 소아용 소프트 외골격 로봇 등 혁신 설계가 선발됐다. 결선 진출팀은 뉴욕 현장 심사에서 2만 5천 달러 상금을 놓고 경쟁한다.",
+          "keywords": [
+            "led",
+            "머신러닝",
+            "디스플레이",
+            "센서",
+            "통신"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24266",
+          "published": "2026-12-01T02:48:00+00:00"
+        },
+        {
+          "category": "AI",
+          "title": "[심층분석] LG전자, CES 2027서 휴머노이드 로봇 '클로이드' 공개…가전기업에서 피지컬 AI 기업으로 전환하나",
+          "originalTitle": "[심층분석] LG전자, CES 2027서 휴머노이드 로봇 '클로이드' 공개…가전기업에서 피지컬 AI 기업으로 전환하나",
+          "source": "뉴스밸류",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이족보행 로봇 공개는 단순한 신제품 발표가 아니다. 가전·모빌리티·스마트홈을 연결하는 LG전자의 인공지능 사업 전략이 소프트웨어 중심의 AI를 현실 공간에서 작동하는 피지컬 AI로 확장하고 있다는 신호다. 관건은 로봇의 보행 기술을 넘어 실제 가사노동과 생활서비스를 수행할 수 있는 지능, 안전성, 가격 경쟁력을 확보하는 데 있다. LG전자가 CES 2027 개막을 앞두고 휴머노이드 로봇 '클로이드(CLOiD)'의 이족보행 모습을 처음 공개했다. 2027년 1월 5일 미국 라스베이거스에서 열리는 글로벌 프레스 콘퍼런스 'LG 월드 프리미어'를 통해 피지컬 AI 기반의 미래 사업 방향을 제시한다.",
+          "keywords": [
+            "모터",
+            "반도체",
+            "가전",
+            "감속기",
+            "인공지능",
+            "센서"
+          ],
+          "rating": 3,
+          "url": "https://www.newsvalue.kr/news/articleView.html?idxno=25165",
+          "published": "2026-12-01T01:00:00+00:00"
+        },
+        {
+          "category": "AI",
+          "title": "STM32CubeProgrammer 2.24: Enter the AI coding era with STM32CubeProgrammer Context and MCP server",
+          "originalTitle": "STM32CubeProgrammer 2.24: Enter the AI coding era with STM32CubeProgrammer Context and MCP server",
+          "source": "STMicroelectronics",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "GLOBAL",
+          "summary": "is highly symbolic because it introduces an MCP server that AI coding agents can use alongside a context document to significantly automate certain tasks. There are also many quality-of-life improvements, both around MCU support for new features and the GUI itself. ST is even ensuring that coding can access and use more of our utility in the hope that it helps developers be more productive. Numerous updates are therefore here because they ensure teams can do more faster. We are also making security features more accessible on additional STM32 series, knowing that a tool like STM32CubeProgrammer can convince teams to strengthen their products with additional safeguards.",
+          "keywords": [
+            "motor",
+            "mcu",
+            "microcontroller",
+            "firmware",
+            "uart",
+            "stm32"
+          ],
+          "rating": 3,
+          "url": "https://blog.st.com/stm32cubeprogrammer/",
+          "published": "2026-11-30T08:00:00+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "스웨즈락, 반도체 Thermal ALD 장비 냉각 시스템 호스 솔루션 공개",
+          "originalTitle": "스웨즈락, 반도체 Thermal ALD 장비 냉각 시스템 호스 솔루션 공개",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "이 기사와 관련해 알려주실 내용이 있으면 남겨 주세요. 스웨즈락(Swagelokⓡ)이 세미콘 코리아 2023에서 ALD7 초고순도 다이어프램 밸브, 적절한 단열 특성으로 공정 안정성을 확보하는 단열 호스 등 최신 제품을 전시하며, 반도체 공정에 맞는 최적화 유체 솔루션을 과시했다. 전자부품 유통기업 마우저 일렉트로닉스가 산업 자동화 사업 영역을 확대한다. AI·로보틱스·스마트팩토리 수요에 대응하기 위해 제품 포트폴리오와 재고를 대폭 확충하고 웹사이트에 전용 메뉴를 신설했다. 2030년 4,000억 달러 규모로 예상되는 산업 자동화 시장을 공략하며, ABB, 지멘스, 슈나이더 일렉트릭 등 주요 제조사와 협력해 센서, 제어 패널, 산업용 전력 솔루션 등을 공급한다.",
+          "keywords": [
+            "반도체",
+            "센서",
+            "통신"
+          ],
+          "rating": 3,
+          "url": "https://www.e4ds.com/sub_view.asp?idx=24257",
+          "published": "2026-11-30T05:43:00+00:00"
+        },
+        {
+          "category": "FIRMWARE",
+          "title": "Open Firmware for Miniware Soldering Gear",
+          "originalTitle": "Open Firmware for Miniware Soldering Gear",
+          "source": "Hackaday",
+          "sourceType": "기술 블로그",
+          "languageGroup": "GLOBAL",
+          "summary": "For the price, Miniware’s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited by the software they ship with. Fortunately for us, the community has taken on the challenge of creating open source firmware for these devices that improves their functionality and adds new features. Created by [Vladislav Zaytsev], OpenWare currently runs on the TS1C cordless soldering iron and MHP50 hot plate, with several other devices on the list for potential future ports. Both versions of the firmware can be run in a web-based emulator, giving users a chance to see what the project has to offer before they actually flash it onto their hardware.",
+          "keywords": [
+            "firmware",
+            "bluetooth"
+          ],
+          "rating": 2,
+          "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+          "published": "2026-12-06T18:00:00+00:00"
+        },
+        {
+          "category": "COMPONENTS",
+          "title": "SDV 시대의 엣지 커넥티비티: 카메라와 디스플레이 연결을 위한 개방형 표준 ASA Motion Link(ASA-ML)",
+          "originalTitle": "SDV 시대의 엣지 커넥티비티: 카메라와 디스플레이 연결을 위한 개방형 표준 ASA Motion Link(ASA-ML)",
+          "source": "e4ds news",
+          "sourceType": "뉴스/검색",
+          "languageGroup": "KR",
+          "summary": "당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다. 고충처리인 강정규 070-4699-5321 , news@e4ds.com (주)채널5코리아 | 서울 금천구 디지털로 178 가산퍼블릭 A동 1824호 | 사업자등록번호 : 113-86-36448 | 대표자 : 명세환 청소년보호책임자 : 장은성 | 발행인, 편집인 : 명세환 | 전화 : 02-866-9957 등록번호 : 서울특별시 아 01366 | 등록일 : 2010년 10월 40일 | 제보메일 : news@e4ds.com 본 콘텐츠의 저작권은 e4ds 뉴스 또는 제공처에 있으며 이를 무단 이용하는 경우 저작권법 등에 따라 법적책임을 질 수 있습니다 (주)채널5코리아 · 서울 금천구 디지털로 178 가산퍼블릭 A동 1824호 청소년보호책임자 장은성 · 발행인, 편집인 명세환 · 전화 02-866-9957 등록번호 서울특별시 아 01366 · 등록일 2010년 10월 40일",
+          "keywords": [
+            "디스플레이"
+          ],
+          "rating": 1,
+          "url": "https://www.e4ds.com/webinar_detail.asp?idx=1048",
+          "published": "2026-11-30T01:33:22+00:00"
+        }
+      ]
+    },
+    {
       "week": "2026-11-30",
       "updated": "2026-11-30T01:37:48.387161+00:00",
       "issueTitle": "전장 기술 TOP 13",
